@@ -5,15 +5,15 @@
     "tagline": "Pulse from the stars, capturing every ripple of tech frontier.",
     "tagline_cn": "来自星辰的脉动，捕捉科技前沿每一丝波动。",
     "version": "2.0",
-    "last_update": "2026-11-18T20:00:32.360179",
-    "total_items": 10
+    "last_update": "2026-12-03T10:30:18.437951",
+    "total_items": 21
   },
   "categories": {
     "ai": {
       "name": "AI & LLM",
       "name_cn": "AI & 大模型",
       "emoji": "🤖",
-      "count": 10
+      "count": 20
     },
     "robotics": {
       "name": "Robotics",
@@ -25,419 +25,621 @@
       "name": "Space",
       "name_cn": "航天",
       "emoji": "🚀",
-      "count": 0
+      "count": 1
     }
   },
   "stats": {
-    "total_items": 10,
-    "today_items": 10,
+    "total_items": 21,
+    "today_items": 21,
     "sources": {
-      "量子位": 5,
-      "HackerNews": 5
+      "HackerNews": 6,
+      "Solidot": 10,
+      "量子位": 5
     },
-    "last_update": "2026-11-18T20:00:32.360179"
+    "last_update": "2026-12-03T10:30:18.437951"
   },
   "trending": [
     {
-      "title": "GPT-6.2难产！OpenAI怕了",
-      "link": "https://www.qbitai.com/2026/11/510914.html",
-      "summary": "OpenAI也终于活成了2022年谷歌的样子",
-      "source": "量子位",
-      "pub_date": "Wed, 18 Nov 2026 07:53:29 +0000",
-      "fetched_at": "2026-11-18T20:00:18.162081",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "link": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "summary": "👍 324 | 💬 969",
+      "source": "HackerNews",
+      "pub_date": "2026-12-02T23:41:51",
+      "fetched_at": "2026-12-03T10:30:07.144926",
+      "categories": [
+        "space"
+      ],
+      "ai_summary": "👍 324 | 💬 969",
+      "keywords": [
+        "nvidia",
+        "partners",
+        "with",
+        "spacex",
+        "to"
+      ],
+      "importance": 1.5
+    },
+    {
+      "title": "亚马逊发布其首个开放权重模型 Ergo",
+      "link": "https://www.solidot.org/story?sid=86048",
+      "summary": "亚马逊发布其首个开放权重模型 Ergo，拥有 1.1 万亿个参数，专为长时程智能体任务设计。它使用的许可证禁止为绕过拒绝响应机制而修改模型权重。Ergo 针对亚马逊自研芯片及其 AI 系统进行了深度优化。当运行在亚马逊的 Trainium3 芯片以及使用 AWS AI 服务 Amazon Bedrock 时，每秒能输出逾 400 个 token。Ergo 模型还提供了一个加速模式（turbo mode），输出的 token 数能达到原来的五倍，从每秒 400 个提高到 2000 个是甚至 2200 个 token。AWS 芯片业务副总裁 Ron Diamant 表示 Ergo 可以与 Anth...",
+      "source": "Solidot",
+      "pub_date": "Wed, 02 Dec 2026 15:13:10 +0800",
+      "fetched_at": "2026-12-03T10:30:02.189458",
       "categories": [
         "ai"
       ],
-      "ai_summary": "OpenAI也终于活成了2022年谷歌的样子",
+      "ai_summary": "亚马逊发布其首个开放权重模型 Ergo，拥有 1.1 万亿个参数，专为长时程智能体任务设计。它使用的许可证禁止为绕过拒绝响应机制而修改模型权重。Ergo 针对亚马逊自研芯片及其 AI 系统进行了深度优化。当运行在亚马逊的 Trainium3 芯片以及使用 AWS AI 服务 Amazon Bedro...",
       "keywords": [
-        "openai",
-        "gpt",
-        "难产",
-        "怕了",
-        "也终于活成了"
+        "ergo",
+        "token",
+        "亚马逊发布其首个开放权重模型",
+        "ai",
+        "aws"
       ],
       "importance": 1.0
     },
     {
-      "title": "Google's AI answers reducing search traffic by 40%",
-      "link": "https://revscope.co/blog/search-seo-geo-2026/",
-      "summary": "👍 459 | 💬 339",
-      "source": "HackerNews",
-      "pub_date": "2026-11-18T08:17:58",
-      "fetched_at": "2026-11-18T20:00:21.288655",
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "link": "https://www.qbitai.com/2026/12/514404.html",
+      "summary": "万亿参数，2200 Token/s",
+      "source": "量子位",
+      "pub_date": "Wed, 02 Dec 2026 06:22:10 +0000",
+      "fetched_at": "2026-12-03T10:30:02.501164",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 459 | 💬 339",
+      "ai_summary": "万亿参数，2200 Token/s",
       "keywords": [
-        "google",
-        "ai",
-        "answers",
-        "reducing",
-        "search"
+        "刚刚",
+        "云计算一哥",
+        "首个开源大模型发布",
+        "有美版",
+        "deepseek"
+      ],
+      "importance": 1.0
+    },
+    {
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "summary": "👍 553 | 💬 364",
+      "source": "HackerNews",
+      "pub_date": "2026-12-03T04:28:54",
+      "fetched_at": "2026-12-03T10:30:12.309999",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "👍 553 | 💬 364",
+      "keywords": [
+        "anthropic",
+        "and",
+        "openai",
+        "should",
+        "release"
+      ],
+      "importance": 1.0
+    },
+    {
+      "title": "在 Steam 取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节",
+      "link": "https://www.solidot.org/story?sid=86055",
+      "summary": "在 Steam 宣布取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节。itch.io 允许开发者使用生成式 AI，但其平台的内容筛选机制比 Steam 更完善，允许玩家过滤掉此类内容。itch.io 的新品节将于明年 2 月底举行，要求参加该活动的游戏或者是未发布游戏，或者是已发布项目的重大更新如 Early Access 状态的游戏发布正式版。参加游戏在活动开始时必须处于可游玩状态，严禁提交由 AI 批量生成的低质量页面。",
+      "source": "Solidot",
+      "pub_date": "Wed, 02 Dec 2026 21:08:29 +0800",
+      "fetched_at": "2026-12-03T10:30:02.188641",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "在 Steam 宣布取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节。itch.io 允许开发者使用生成式 AI，但其平台的内容筛选机制比 Steam 更完善，允许玩家过滤掉此类内容。itch.io 的新品节将于明年 2 月底举行，要求参加该活动的游戏或者是未发布游戏，...",
+      "keywords": [
+        "itch",
+        "io",
+        "steam",
+        "月的新品节后",
+        "独立游戏商店"
       ],
       "importance": 0.5
     },
     {
-      "title": "全球首个医疗健康AI独立评测与分析平台InclusionMed正式上线",
-      "link": "https://www.qbitai.com/2026/11/510916.html",
-      "summary": "近日，全球首个医疗健康 AI 独立评测与分析平台InclusionMed 正式上线",
-      "source": "量子位",
-      "pub_date": "Wed, 18 Nov 2026 07:24:50 +0000",
-      "fetched_at": "2026-11-18T20:00:18.162218",
+      "title": "Michael Caine 爵士去世，享年 93 岁",
+      "link": "https://www.solidot.org/story?sid=86046",
+      "summary": "Michael Caine 爵士周二在伦敦去世，享年 93 岁。他的演艺生涯长达 60 年，出演过 160 部电影，早期的知名电影包括了《猛鹰突击兵团（The Eagle Has Landed）》、《汉娜姐妹（Hannah and Her Sisters ）》和《苹果酒屋法则（The Cider House Rules）》，后期以配角出演了克里斯托弗·诺兰执导的多部电影，其中包括《蝙蝠侠》系列、《盗梦空间》 和《星际穿越》等。他因为《汉娜姐妹》和《苹果酒屋法则》的表演两度荣获奥斯卡配角奖。Caine 于 1933 年 3 月 14 日出生在伦敦 Rotherhithe，母亲是女佣父亲是鱼场搬运...",
+      "source": "Solidot",
+      "pub_date": "Wed, 02 Dec 2026 13:48:30 +0800",
+      "fetched_at": "2026-12-03T10:30:02.189769",
       "categories": [
         "ai"
       ],
-      "ai_summary": "近日，全球首个医疗健康 AI 独立评测与分析平台InclusionMed 正式上线",
+      "ai_summary": "Michael Caine 爵士周二在伦敦去世，享年 93 岁。他的演艺生涯长达 60 年，出演过 160 部电影，早期的知名电影包括了《猛鹰突击兵团（The Eagle Has Landed）》、《汉娜姐妹（Hannah and Her Sisters ）》和《苹果酒屋法则（The Cider H...",
       "keywords": [
-        "全球首个医疗健康",
-        "ai",
-        "独立评测与分析平台",
-        "inclusionmed",
-        "正式上线"
+        "caine",
+        "michael",
+        "享年",
+        "the",
+        "汉娜姐妹"
       ],
-      "importance": 0
+      "importance": 0.5
     },
     {
-      "title": "潜伏小红书48h：AI时代，顶尖技术人才都在聊什么？",
-      "link": "https://www.qbitai.com/2026/11/510737.html",
-      "summary": "小红书校招沙龙，一群技术高手认真对待年轻人的野心",
-      "source": "量子位",
-      "pub_date": "Wed, 18 Nov 2026 02:49:23 +0000",
-      "fetched_at": "2026-11-18T20:00:18.162596",
+      "title": "Google 宣布扩大短信验证以解锁被封禁的账号",
+      "link": "https://www.solidot.org/story?sid=86043",
+      "summary": "众所周知，如果你的 Google 账号被自动系统错误封禁了，你很难从搜索巨人找到活人帮助解除封禁，除非你的遭遇辛运的通过社交媒体广泛传播，以至于传到了 Google 的员工或高管耳中。上周末的 Railway 的工程师 Noah Dunnagan 就是这一幸运儿。Dunnagan 猜测他的 Google 账号被封禁与使用 Google 的 AI 编程工具 Antigravity 有关。Google 听到之后立即采取了行动解除了封禁，同时否认与 Antigravity 相关。为了减少错误封杀，Google 宣布从 12 月 1 日起将扩大通过短信验证解除账户锁定的适用范围。但它没有披露更多细节。",
+      "source": "Solidot",
+      "pub_date": "Tue, 01 Dec 2026 21:10:07 +0800",
+      "fetched_at": "2026-12-03T10:30:02.190205",
       "categories": [
         "ai"
       ],
-      "ai_summary": "小红书校招沙龙，一群技术高手认真对待年轻人的野心",
+      "ai_summary": "众所周知，如果你的 Google 账号被自动系统错误封禁了，你很难从搜索巨人找到活人帮助解除封禁，除非你的遭遇辛运的通过社交媒体广泛传播，以至于传到了 Google 的员工或高管耳中。上周末的 Railway 的工程师 Noah Dunnagan 就是这一幸运儿。Dunnagan 猜测他的 Goog...",
       "keywords": [
-        "潜伏小红书",
-        "ai",
-        "时代",
-        "顶尖技术人才都在聊什么",
-        "小红书校招沙龙"
+        "google",
+        "dunnagan",
+        "antigravity",
+        "宣布扩大短信验证以解锁被封禁的账号",
+        "众所周知"
       ],
-      "importance": 0
+      "importance": 0.5
     },
     {
-      "title": "GPT-6.2 Astra和Sol王炸双发！3D又危了",
-      "link": "https://www.qbitai.com/2026/11/510707.html",
-      "summary": "Sol逼近旗舰性能",
-      "source": "量子位",
-      "pub_date": "Wed, 18 Nov 2026 00:49:14 +0000",
-      "fetched_at": "2026-11-18T20:00:18.162829",
+      "title": "Anthropic 模型在基于格的后量子算法中发现弱点",
+      "link": "https://www.solidot.org/story?sid=86040",
+      "summary": "Anthropic 称其内部模型在基于格的后量子算法中发现了弱点。NIST 批准的后量子加密和签名算法有三种是基于格。后量子加密流行基于格的算法是因为寻找格上的最短向量被认为是计算机领域最困难的问题之一，至今没有经典或量子算法能在多项式时间内解决该问题。Anthropic 称其发现对现有的安全系统不构成实际威胁，但动摇了对基于格的算法的长期信心。Claude 最新模型在两种格算法 ML-KEM 和 ML-DSA 中发现了缺陷，其使用的一种算法在理论上能解决 ML-KEM 和 ML-DSA 的部分数学问题，但在实际中其运行速度要比现有的加密破解方法慢得多。",
+      "source": "Solidot",
+      "pub_date": "Tue, 01 Dec 2026 17:58:26 +0800",
+      "fetched_at": "2026-12-03T10:30:02.190625",
       "categories": [
         "ai"
       ],
-      "ai_summary": "Sol逼近旗舰性能",
+      "ai_summary": "Anthropic 称其内部模型在基于格的后量子算法中发现了弱点。NIST 批准的后量子加密和签名算法有三种是基于格。后量子加密流行基于格的算法是因为寻找格上的最短向量被认为是计算机领域最困难的问题之一，至今没有经典或量子算法能在多项式时间内解决该问题。Anthropic 称其发现对现有的安全系统不...",
       "keywords": [
-        "sol",
-        "gpt",
-        "astra",
-        "王炸双发",
-        "又危了"
+        "ml",
+        "anthropic",
+        "kem",
+        "dsa",
+        "模型在基于格的后量子算法中发现弱点"
       ],
-      "importance": 0
+      "importance": 0.5
     },
     {
-      "title": "李沐加盟的Aimotion，是一家什么AI公司？",
-      "link": "https://www.qbitai.com/2026/11/510688.html",
-      "summary": "瞄准「产业级世界模型」",
-      "source": "量子位",
-      "pub_date": "Tue, 17 Nov 2026 11:40:37 +0000",
-      "fetched_at": "2026-11-18T20:00:18.163055",
+      "title": "亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软",
+      "link": "https://www.solidot.org/story?sid=86038",
+      "summary": "微软云业务部门 Azure 的营收占亚马逊 AWS 部门营收的比例从两年前的 58% 增至了如今的 72%，电商巨人因此决定直接挑战微软的核心产品 Word、Excel 和 PowerPoint，它透露了自己的字处理软件 Quick Docs 和电子表格 Quick Sheets。AWS 副总裁 Swami Sivasubramanian 透露这些应用是在 AI 智能体帮助下开发的。它们将提供在线版本，计划针对惠普设备推出原生版本。亚马逊与惠普合作在 AI PC 上本地运行较低需求的任务，将更复杂的请求发送至云端以降低运营成本。企业能为员工部署这些新应用，无需额外付费，但员工必须订阅 AWS ...",
+      "source": "Solidot",
+      "pub_date": "Tue, 01 Dec 2026 16:58:26 +0800",
+      "fetched_at": "2026-12-03T10:30:02.190783",
       "categories": [
         "ai"
       ],
-      "ai_summary": "瞄准「产业级世界模型」",
-      "keywords": [
-        "李沐加盟的",
-        "aimotion",
-        "是一家什么",
-        "ai",
-        "公司"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "I had AI read my entire field, Theoretical Astrophysics",
-      "link": "https://science.caseyhandmer.com/physics/",
-      "summary": "👍 3 | 💬 0",
-      "source": "HackerNews",
-      "pub_date": "2026-11-18T19:45:02",
-      "fetched_at": "2026-11-18T20:00:23.873331",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "👍 3 | 💬 0",
-      "keywords": [
-        "had",
-        "ai",
-        "read",
-        "my",
-        "entire"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "MAI Code 2 and Code 2 Flash",
-      "link": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
-      "summary": "👍 377 | 💬 155",
-      "source": "HackerNews",
-      "pub_date": "2026-11-18T02:25:13",
-      "fetched_at": "2026-11-18T20:00:29.037954",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "👍 377 | 💬 155",
-      "keywords": [
-        "code",
-        "mai",
-        "and",
-        "flash"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
-      "link": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
-      "summary": "👍 207 | 💬 287",
-      "source": "HackerNews",
-      "pub_date": "2026-11-18T05:16:12",
-      "fetched_at": "2026-11-18T20:00:30.183218",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "👍 207 | 💬 287",
-      "keywords": [
-        "harvard",
-        "researchers",
-        "find",
-        "ai",
-        "coding"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "AI is killing All About Berlin",
-      "link": "https://nicolasbouliane.com/blog/death-by-ai",
-      "summary": "👍 429 | 💬 403",
-      "source": "HackerNews",
-      "pub_date": "2026-11-18T14:47:26",
-      "fetched_at": "2026-11-18T20:00:31.221995",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "👍 429 | 💬 403",
+      "ai_summary": "微软云业务部门 Azure 的营收占亚马逊 AWS 部门营收的比例从两年前的 58% 增至了如今的 72%，电商巨人因此决定直接挑战微软的核心产品 Word、Excel 和 PowerPoint，它透露了自己的字处理软件 Quick Docs 和电子表格 Quick Sheets。AWS 副总裁 S...",
       "keywords": [
         "ai",
-        "is",
-        "killing",
-        "all",
-        "about"
+        "aws",
+        "quick",
+        "亚马逊透露",
+        "驱动的字处理和电子表格应用挑战微软"
       ],
-      "importance": 0
+      "importance": 0.5
+    },
+    {
+      "title": "洛杉矶联合学区禁用 Google AI 功能，考虑停止依靠 Google 产品",
+      "link": "https://www.solidot.org/story?sid=86036",
+      "summary": "洛杉矶联合学区（Los Angeles Unified School District）有大约 50 万名学生，出于对学生安全以及 AI 对学习影响的担忧，学区在学校配发的设备上暂时禁用了 Google 的 AI Overviews 功能。由于 Google拒绝将其搜索引擎与 AI 功能分开，包括洛杉矶联合学区在内的美国学区正在考虑完全抛弃 Google 产品。Google 迫使美国学区在限制学生使用 AI 和访问其搜索引擎之间做选择。洛杉矶联合学区首席信息官 Jack Kelanic 在 AI 专题会议上透露，学区在学年初已在配发给学生设备上禁用了 Google AI 模式，教育工作者和教职...",
+      "source": "Solidot",
+      "pub_date": "Tue, 01 Dec 2026 14:51:31 +0800",
+      "fetched_at": "2026-12-03T10:30:02.191077",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "洛杉矶联合学区（Los Angeles Unified School District）有大约 50 万名学生，出于对学生安全以及 AI 对学习影响的担忧，学区在学校配发的设备上暂时禁用了 Google 的 AI Overviews 功能。由于 Google拒绝将其搜索引擎与 AI 功能分开，包括洛...",
+      "keywords": [
+        "google",
+        "ai",
+        "功能",
+        "产品",
+        "洛杉矶联合学区禁用"
+      ],
+      "importance": 0.5
     }
   ],
   "latest": [
     {
-      "title": "AI is killing All About Berlin",
-      "link": "https://nicolasbouliane.com/blog/death-by-ai",
-      "summary": "👍 429 | 💬 403",
+      "title": "AI adoption is an org design problem",
+      "link": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "summary": "👍 129 | 💬 106",
       "source": "HackerNews",
-      "pub_date": "2026-11-18T14:47:26",
-      "fetched_at": "2026-11-18T20:00:31.221995",
+      "pub_date": "2026-12-03T02:22:32",
+      "fetched_at": "2026-12-03T10:30:18.363627",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 429 | 💬 403",
+      "ai_summary": "👍 129 | 💬 106",
       "keywords": [
         "ai",
+        "adoption",
         "is",
-        "killing",
-        "all",
-        "about"
+        "an",
+        "org"
       ],
       "importance": 0
     },
     {
-      "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
-      "link": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
-      "summary": "👍 207 | 💬 287",
+      "title": "Kagi Us-East4 Outage",
+      "link": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
+      "summary": "👍 92 | 💬 24",
       "source": "HackerNews",
-      "pub_date": "2026-11-18T05:16:12",
-      "fetched_at": "2026-11-18T20:00:30.183218",
+      "pub_date": "2026-12-03T02:17:12",
+      "fetched_at": "2026-12-03T10:30:17.726815",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 207 | 💬 287",
+      "ai_summary": "👍 92 | 💬 24",
       "keywords": [
-        "harvard",
-        "researchers",
-        "find",
-        "ai",
-        "coding"
+        "kagi",
+        "us",
+        "east",
+        "outage"
       ],
       "importance": 0
     },
     {
-      "title": "MAI Code 2 and Code 2 Flash",
-      "link": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
-      "summary": "👍 377 | 💬 155",
+      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "link": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+      "summary": "👍 151 | 💬 156",
       "source": "HackerNews",
-      "pub_date": "2026-11-18T02:25:13",
-      "fetched_at": "2026-11-18T20:00:29.037954",
+      "pub_date": "2026-12-03T00:35:22",
+      "fetched_at": "2026-12-03T10:30:15.043109",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 377 | 💬 155",
+      "ai_summary": "👍 151 | 💬 156",
       "keywords": [
-        "code",
-        "mai",
+        "home",
+        "suspected",
+        "of",
+        "hosting",
+        "north"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "summary": "👍 553 | 💬 364",
+      "source": "HackerNews",
+      "pub_date": "2026-12-03T04:28:54",
+      "fetched_at": "2026-12-03T10:30:12.309999",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "👍 553 | 💬 364",
+      "keywords": [
+        "anthropic",
         "and",
-        "flash"
+        "openai",
+        "should",
+        "release"
+      ],
+      "importance": 1.0
+    },
+    {
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "link": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "summary": "👍 324 | 💬 969",
+      "source": "HackerNews",
+      "pub_date": "2026-12-02T23:41:51",
+      "fetched_at": "2026-12-03T10:30:07.144926",
+      "categories": [
+        "space"
+      ],
+      "ai_summary": "👍 324 | 💬 969",
+      "keywords": [
+        "nvidia",
+        "partners",
+        "with",
+        "spacex",
+        "to"
+      ],
+      "importance": 1.5
+    },
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "summary": "👍 497 | 💬 111",
+      "source": "HackerNews",
+      "pub_date": "2026-12-03T05:26:00",
+      "fetched_at": "2026-12-03T10:30:03.943597",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "👍 497 | 💬 111",
+      "keywords": [
+        "wireguard",
+        "post",
+        "quantum",
+        "ongoing",
+        "ai"
       ],
       "importance": 0
     },
     {
-      "title": "I had AI read my entire field, Theoretical Astrophysics",
-      "link": "https://science.caseyhandmer.com/physics/",
-      "summary": "👍 3 | 💬 0",
-      "source": "HackerNews",
-      "pub_date": "2026-11-18T19:45:02",
-      "fetched_at": "2026-11-18T20:00:23.873331",
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "link": "https://www.qbitai.com/2026/12/514133.html",
+      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "source": "量子位",
+      "pub_date": "Tue, 01 Dec 2026 09:25:58 +0000",
+      "fetched_at": "2026-12-03T10:30:02.501928",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 3 | 💬 0",
+      "ai_summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
       "keywords": [
-        "had",
-        "ai",
-        "read",
-        "my",
-        "entire"
+        "gpt",
+        "级视觉能力塞进",
+        "模型",
+        "百度开源新作卷疯了",
+        "梗图"
       ],
       "importance": 0
     },
     {
-      "title": "Google's AI answers reducing search traffic by 40%",
-      "link": "https://revscope.co/blog/search-seo-geo-2026/",
-      "summary": "👍 459 | 💬 339",
-      "source": "HackerNews",
-      "pub_date": "2026-11-18T08:17:58",
-      "fetched_at": "2026-11-18T20:00:21.288655",
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "link": "https://www.qbitai.com/2026/12/514239.html",
+      "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+      "source": "量子位",
+      "pub_date": "Tue, 01 Dec 2026 10:30:08 +0000",
+      "fetched_at": "2026-12-03T10:30:02.501778",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 459 | 💬 339",
+      "ai_summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
       "keywords": [
-        "google",
+        "自动驾驶大模型的六个问题",
+        "小米想明白了什么",
+        "深入解读小米自驾团队最新技术报告",
+        "drivefoundry",
+        "车上做决定和车下改模型"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
+      "link": "https://www.qbitai.com/2026/12/514391.html",
+      "summary": "12月9日，锁定MEET2027智能未来大会",
+      "source": "量子位",
+      "pub_date": "Wed, 02 Dec 2026 03:17:08 +0000",
+      "fetched_at": "2026-12-03T10:30:02.501385",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "12月9日，锁定MEET2027智能未来大会",
+      "keywords": [
+        "倒计时",
+        "一年一度的",
         "ai",
-        "answers",
-        "reducing",
-        "search"
+        "年度大戏",
+        "不要错过"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "link": "https://www.qbitai.com/2026/12/514400.html",
+      "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+      "source": "量子位",
+      "pub_date": "Wed, 02 Dec 2026 06:04:44 +0000",
+      "fetched_at": "2026-12-03T10:30:02.501282",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+      "keywords": [
+        "omai",
+        "联汇再获资本青睐完成新一轮融资",
+        "加速领跑物理",
+        "ai",
+        "基础模型"
       ],
       "importance": 0.5
     },
     {
-      "title": "李沐加盟的Aimotion，是一家什么AI公司？",
-      "link": "https://www.qbitai.com/2026/11/510688.html",
-      "summary": "瞄准「产业级世界模型」",
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "link": "https://www.qbitai.com/2026/12/514404.html",
+      "summary": "万亿参数，2200 Token/s",
       "source": "量子位",
-      "pub_date": "Tue, 17 Nov 2026 11:40:37 +0000",
-      "fetched_at": "2026-11-18T20:00:18.163055",
+      "pub_date": "Wed, 02 Dec 2026 06:22:10 +0000",
+      "fetched_at": "2026-12-03T10:30:02.501164",
       "categories": [
         "ai"
       ],
-      "ai_summary": "瞄准「产业级世界模型」",
+      "ai_summary": "万亿参数，2200 Token/s",
       "keywords": [
-        "李沐加盟的",
-        "aimotion",
-        "是一家什么",
-        "ai",
-        "公司"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "GPT-6.2 Astra和Sol王炸双发！3D又危了",
-      "link": "https://www.qbitai.com/2026/11/510707.html",
-      "summary": "Sol逼近旗舰性能",
-      "source": "量子位",
-      "pub_date": "Wed, 18 Nov 2026 00:49:14 +0000",
-      "fetched_at": "2026-11-18T20:00:18.162829",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "Sol逼近旗舰性能",
-      "keywords": [
-        "sol",
-        "gpt",
-        "astra",
-        "王炸双发",
-        "又危了"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "潜伏小红书48h：AI时代，顶尖技术人才都在聊什么？",
-      "link": "https://www.qbitai.com/2026/11/510737.html",
-      "summary": "小红书校招沙龙，一群技术高手认真对待年轻人的野心",
-      "source": "量子位",
-      "pub_date": "Wed, 18 Nov 2026 02:49:23 +0000",
-      "fetched_at": "2026-11-18T20:00:18.162596",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "小红书校招沙龙，一群技术高手认真对待年轻人的野心",
-      "keywords": [
-        "潜伏小红书",
-        "ai",
-        "时代",
-        "顶尖技术人才都在聊什么",
-        "小红书校招沙龙"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "全球首个医疗健康AI独立评测与分析平台InclusionMed正式上线",
-      "link": "https://www.qbitai.com/2026/11/510916.html",
-      "summary": "近日，全球首个医疗健康 AI 独立评测与分析平台InclusionMed 正式上线",
-      "source": "量子位",
-      "pub_date": "Wed, 18 Nov 2026 07:24:50 +0000",
-      "fetched_at": "2026-11-18T20:00:18.162218",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "近日，全球首个医疗健康 AI 独立评测与分析平台InclusionMed 正式上线",
-      "keywords": [
-        "全球首个医疗健康",
-        "ai",
-        "独立评测与分析平台",
-        "inclusionmed",
-        "正式上线"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "GPT-6.2难产！OpenAI怕了",
-      "link": "https://www.qbitai.com/2026/11/510914.html",
-      "summary": "OpenAI也终于活成了2022年谷歌的样子",
-      "source": "量子位",
-      "pub_date": "Wed, 18 Nov 2026 07:53:29 +0000",
-      "fetched_at": "2026-11-18T20:00:18.162081",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "OpenAI也终于活成了2022年谷歌的样子",
-      "keywords": [
-        "openai",
-        "gpt",
-        "难产",
-        "怕了",
-        "也终于活成了"
+        "刚刚",
+        "云计算一哥",
+        "首个开源大模型发布",
+        "有美版",
+        "deepseek"
       ],
       "importance": 1.0
+    },
+    {
+      "title": "洛杉矶联合学区禁用 Google AI 功能，考虑停止依靠 Google 产品",
+      "link": "https://www.solidot.org/story?sid=86036",
+      "summary": "洛杉矶联合学区（Los Angeles Unified School District）有大约 50 万名学生，出于对学生安全以及 AI 对学习影响的担忧，学区在学校配发的设备上暂时禁用了 Google 的 AI Overviews 功能。由于 Google拒绝将其搜索引擎与 AI 功能分开，包括洛杉矶联合学区在内的美国学区正在考虑完全抛弃 Google 产品。Google 迫使美国学区在限制学生使用 AI 和访问其搜索引擎之间做选择。洛杉矶联合学区首席信息官 Jack Kelanic 在 AI 专题会议上透露，学区在学年初已在配发给学生设备上禁用了 Google AI 模式，教育工作者和教职...",
+      "source": "Solidot",
+      "pub_date": "Tue, 01 Dec 2026 14:51:31 +0800",
+      "fetched_at": "2026-12-03T10:30:02.191077",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "洛杉矶联合学区（Los Angeles Unified School District）有大约 50 万名学生，出于对学生安全以及 AI 对学习影响的担忧，学区在学校配发的设备上暂时禁用了 Google 的 AI Overviews 功能。由于 Google拒绝将其搜索引擎与 AI 功能分开，包括洛...",
+      "keywords": [
+        "google",
+        "ai",
+        "功能",
+        "产品",
+        "洛杉矶联合学区禁用"
+      ],
+      "importance": 0.5
+    },
+    {
+      "title": "由于 AI slop 大量涌入 Valve 取消明年 2 月的 Steam 新品节",
+      "link": "https://www.solidot.org/story?sid=86037",
+      "summary": "由于 AI slop 游戏大量涌入 Valve 宣布取消明年 2 月的 Steam 新品节。此前独立游戏开发者已经报告 Valve 的游戏审核流程出现了严重滞后，以前通常只需要 3-5 个工作日完成的审核如今需要数周时间。Valve 称正努力处理积压的审核请求，而举办新品节前后审核问题会更严重，因为为赶上新品节游戏开发者会递交大量 Demo。Valve 表示正投入更多时间进行改进，但这些措施无法在 2 月前准备就绪。Valve 还将增聘人员应对激增的审核。Valve 没有在公告里提及生成式 AI，但生成式 AI 显然是其新游戏激增的主要原因。2026 年 10 月的新品节包含了 7240 款游...",
+      "source": "Solidot",
+      "pub_date": "Tue, 01 Dec 2026 15:43:23 +0800",
+      "fetched_at": "2026-12-03T10:30:02.190926",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "由于 AI slop 游戏大量涌入 Valve 宣布取消明年 2 月的 Steam 新品节。此前独立游戏开发者已经报告 Valve 的游戏审核流程出现了严重滞后，以前通常只需要 3-5 个工作日完成的审核如今需要数周时间。Valve 称正努力处理积压的审核请求，而举办新品节前后审核问题会更严重，因为...",
+      "keywords": [
+        "valve",
+        "ai",
+        "由于",
+        "slop",
+        "月的"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软",
+      "link": "https://www.solidot.org/story?sid=86038",
+      "summary": "微软云业务部门 Azure 的营收占亚马逊 AWS 部门营收的比例从两年前的 58% 增至了如今的 72%，电商巨人因此决定直接挑战微软的核心产品 Word、Excel 和 PowerPoint，它透露了自己的字处理软件 Quick Docs 和电子表格 Quick Sheets。AWS 副总裁 Swami Sivasubramanian 透露这些应用是在 AI 智能体帮助下开发的。它们将提供在线版本，计划针对惠普设备推出原生版本。亚马逊与惠普合作在 AI PC 上本地运行较低需求的任务，将更复杂的请求发送至云端以降低运营成本。企业能为员工部署这些新应用，无需额外付费，但员工必须订阅 AWS ...",
+      "source": "Solidot",
+      "pub_date": "Tue, 01 Dec 2026 16:58:26 +0800",
+      "fetched_at": "2026-12-03T10:30:02.190783",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "微软云业务部门 Azure 的营收占亚马逊 AWS 部门营收的比例从两年前的 58% 增至了如今的 72%，电商巨人因此决定直接挑战微软的核心产品 Word、Excel 和 PowerPoint，它透露了自己的字处理软件 Quick Docs 和电子表格 Quick Sheets。AWS 副总裁 S...",
+      "keywords": [
+        "ai",
+        "aws",
+        "quick",
+        "亚马逊透露",
+        "驱动的字处理和电子表格应用挑战微软"
+      ],
+      "importance": 0.5
+    },
+    {
+      "title": "Anthropic 模型在基于格的后量子算法中发现弱点",
+      "link": "https://www.solidot.org/story?sid=86040",
+      "summary": "Anthropic 称其内部模型在基于格的后量子算法中发现了弱点。NIST 批准的后量子加密和签名算法有三种是基于格。后量子加密流行基于格的算法是因为寻找格上的最短向量被认为是计算机领域最困难的问题之一，至今没有经典或量子算法能在多项式时间内解决该问题。Anthropic 称其发现对现有的安全系统不构成实际威胁，但动摇了对基于格的算法的长期信心。Claude 最新模型在两种格算法 ML-KEM 和 ML-DSA 中发现了缺陷，其使用的一种算法在理论上能解决 ML-KEM 和 ML-DSA 的部分数学问题，但在实际中其运行速度要比现有的加密破解方法慢得多。",
+      "source": "Solidot",
+      "pub_date": "Tue, 01 Dec 2026 17:58:26 +0800",
+      "fetched_at": "2026-12-03T10:30:02.190625",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "Anthropic 称其内部模型在基于格的后量子算法中发现了弱点。NIST 批准的后量子加密和签名算法有三种是基于格。后量子加密流行基于格的算法是因为寻找格上的最短向量被认为是计算机领域最困难的问题之一，至今没有经典或量子算法能在多项式时间内解决该问题。Anthropic 称其发现对现有的安全系统不...",
+      "keywords": [
+        "ml",
+        "anthropic",
+        "kem",
+        "dsa",
+        "模型在基于格的后量子算法中发现弱点"
+      ],
+      "importance": 0.5
+    },
+    {
+      "title": "牛津的 2026 年年度单词是 slopaganda",
+      "link": "https://www.solidot.org/story?sid=86041",
+      "summary": "2026 年的牛津年度单词是 slopaganda。牛津语言专家从四个候选单词——doomerism、microdrama、post-literate和 slopaganda——中间挑选出 slopaganda，它的定义是利用生成式 AI 制作、通过网络——尤其是社交媒体——广泛传播的低质量宣传内容。它由 slop 和 propaganda 两个单词组合而成。slopaganda 以前被用于比喻粗制滥造、缺乏深度思考与分析的内容。随着 AI 的兴起，这一单词被赋予了更具体的含义。2025 年底，三名研究人员重新引入 slopaganda 用于表示 AI 制作的低质量宣传内容。选择这一单词反映了...",
+      "source": "Solidot",
+      "pub_date": "Tue, 01 Dec 2026 20:49:07 +0800",
+      "fetched_at": "2026-12-03T10:30:02.190487",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "2026 年的牛津年度单词是 slopaganda。牛津语言专家从四个候选单词——doomerism、microdrama、post-literate和 slopaganda——中间挑选出 slopaganda，它的定义是利用生成式 AI 制作、通过网络——尤其是社交媒体——广泛传播的低质量宣传内容...",
+      "keywords": [
+        "slopaganda",
+        "ai",
+        "牛津的",
+        "年年度单词是",
+        "年的牛津年度单词是"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "Google 宣布扩大短信验证以解锁被封禁的账号",
+      "link": "https://www.solidot.org/story?sid=86043",
+      "summary": "众所周知，如果你的 Google 账号被自动系统错误封禁了，你很难从搜索巨人找到活人帮助解除封禁，除非你的遭遇辛运的通过社交媒体广泛传播，以至于传到了 Google 的员工或高管耳中。上周末的 Railway 的工程师 Noah Dunnagan 就是这一幸运儿。Dunnagan 猜测他的 Google 账号被封禁与使用 Google 的 AI 编程工具 Antigravity 有关。Google 听到之后立即采取了行动解除了封禁，同时否认与 Antigravity 相关。为了减少错误封杀，Google 宣布从 12 月 1 日起将扩大通过短信验证解除账户锁定的适用范围。但它没有披露更多细节。",
+      "source": "Solidot",
+      "pub_date": "Tue, 01 Dec 2026 21:10:07 +0800",
+      "fetched_at": "2026-12-03T10:30:02.190205",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "众所周知，如果你的 Google 账号被自动系统错误封禁了，你很难从搜索巨人找到活人帮助解除封禁，除非你的遭遇辛运的通过社交媒体广泛传播，以至于传到了 Google 的员工或高管耳中。上周末的 Railway 的工程师 Noah Dunnagan 就是这一幸运儿。Dunnagan 猜测他的 Goog...",
+      "keywords": [
+        "google",
+        "dunnagan",
+        "antigravity",
+        "宣布扩大短信验证以解锁被封禁的账号",
+        "众所周知"
+      ],
+      "importance": 0.5
+    },
+    {
+      "title": "Michael Caine 爵士去世，享年 93 岁",
+      "link": "https://www.solidot.org/story?sid=86046",
+      "summary": "Michael Caine 爵士周二在伦敦去世，享年 93 岁。他的演艺生涯长达 60 年，出演过 160 部电影，早期的知名电影包括了《猛鹰突击兵团（The Eagle Has Landed）》、《汉娜姐妹（Hannah and Her Sisters ）》和《苹果酒屋法则（The Cider House Rules）》，后期以配角出演了克里斯托弗·诺兰执导的多部电影，其中包括《蝙蝠侠》系列、《盗梦空间》 和《星际穿越》等。他因为《汉娜姐妹》和《苹果酒屋法则》的表演两度荣获奥斯卡配角奖。Caine 于 1933 年 3 月 14 日出生在伦敦 Rotherhithe，母亲是女佣父亲是鱼场搬运...",
+      "source": "Solidot",
+      "pub_date": "Wed, 02 Dec 2026 13:48:30 +0800",
+      "fetched_at": "2026-12-03T10:30:02.189769",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "Michael Caine 爵士周二在伦敦去世，享年 93 岁。他的演艺生涯长达 60 年，出演过 160 部电影，早期的知名电影包括了《猛鹰突击兵团（The Eagle Has Landed）》、《汉娜姐妹（Hannah and Her Sisters ）》和《苹果酒屋法则（The Cider H...",
+      "keywords": [
+        "caine",
+        "michael",
+        "享年",
+        "the",
+        "汉娜姐妹"
+      ],
+      "importance": 0.5
+    },
+    {
+      "title": "亚马逊发布其首个开放权重模型 Ergo",
+      "link": "https://www.solidot.org/story?sid=86048",
+      "summary": "亚马逊发布其首个开放权重模型 Ergo，拥有 1.1 万亿个参数，专为长时程智能体任务设计。它使用的许可证禁止为绕过拒绝响应机制而修改模型权重。Ergo 针对亚马逊自研芯片及其 AI 系统进行了深度优化。当运行在亚马逊的 Trainium3 芯片以及使用 AWS AI 服务 Amazon Bedrock 时，每秒能输出逾 400 个 token。Ergo 模型还提供了一个加速模式（turbo mode），输出的 token 数能达到原来的五倍，从每秒 400 个提高到 2000 个是甚至 2200 个 token。AWS 芯片业务副总裁 Ron Diamant 表示 Ergo 可以与 Anth...",
+      "source": "Solidot",
+      "pub_date": "Wed, 02 Dec 2026 15:13:10 +0800",
+      "fetched_at": "2026-12-03T10:30:02.189458",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "亚马逊发布其首个开放权重模型 Ergo，拥有 1.1 万亿个参数，专为长时程智能体任务设计。它使用的许可证禁止为绕过拒绝响应机制而修改模型权重。Ergo 针对亚马逊自研芯片及其 AI 系统进行了深度优化。当运行在亚马逊的 Trainium3 芯片以及使用 AWS AI 服务 Amazon Bedro...",
+      "keywords": [
+        "ergo",
+        "token",
+        "亚马逊发布其首个开放权重模型",
+        "ai",
+        "aws"
+      ],
+      "importance": 1.0
+    },
+    {
+      "title": "在 Steam 取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节",
+      "link": "https://www.solidot.org/story?sid=86055",
+      "summary": "在 Steam 宣布取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节。itch.io 允许开发者使用生成式 AI，但其平台的内容筛选机制比 Steam 更完善，允许玩家过滤掉此类内容。itch.io 的新品节将于明年 2 月底举行，要求参加该活动的游戏或者是未发布游戏，或者是已发布项目的重大更新如 Early Access 状态的游戏发布正式版。参加游戏在活动开始时必须处于可游玩状态，严禁提交由 AI 批量生成的低质量页面。",
+      "source": "Solidot",
+      "pub_date": "Wed, 02 Dec 2026 21:08:29 +0800",
+      "fetched_at": "2026-12-03T10:30:02.188641",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "在 Steam 宣布取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节。itch.io 允许开发者使用生成式 AI，但其平台的内容筛选机制比 Steam 更完善，允许玩家过滤掉此类内容。itch.io 的新品节将于明年 2 月底举行，要求参加该活动的游戏或者是未发布游戏，...",
+      "keywords": [
+        "itch",
+        "io",
+        "steam",
+        "月的新品节后",
+        "独立游戏商店"
+      ],
+      "importance": 0.5
     }
   ],
-  "updated_at": "2026-11-18T20:00:32.360179"
+  "updated_at": "2026-12-03T10:30:18.437951"
 }

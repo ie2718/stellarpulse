@@ -5,15 +5,15 @@
     "tagline": "Pulse from the stars, capturing every ripple of tech frontier.",
     "tagline_cn": "来自星辰的脉动，捕捉科技前沿每一丝波动。",
     "version": "2.0",
-    "last_update": "2026-12-03T12:00:29.191462",
-    "total_items": 20
+    "last_update": "2026-12-03T20:00:24.768739",
+    "total_items": 18
   },
   "categories": {
     "ai": {
       "name": "AI & LLM",
       "name_cn": "AI & 大模型",
       "emoji": "🤖",
-      "count": 19
+      "count": 17
     },
     "robotics": {
       "name": "Robotics",
@@ -29,27 +29,27 @@
     }
   },
   "stats": {
-    "total_items": 20,
-    "today_items": 20,
+    "total_items": 18,
+    "today_items": 18,
     "sources": {
       "HackerNews": 5,
-      "Solidot": 10,
-      "量子位": 5
+      "Solidot": 7,
+      "量子位": 6
     },
-    "last_update": "2026-12-03T12:00:29.191462"
+    "last_update": "2026-12-03T20:00:24.768739"
   },
   "trending": [
     {
       "title": "Nvidia partners with SpaceX to launch datacenters into space",
       "link": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "summary": "👍 356 | 💬 1054",
+      "summary": "👍 486 | 💬 1344",
       "source": "HackerNews",
       "pub_date": "2026-12-02T23:41:51",
-      "fetched_at": "2026-12-03T12:00:16.087165",
+      "fetched_at": "2026-12-03T20:00:17.638144",
       "categories": [
         "space"
       ],
-      "ai_summary": "👍 356 | 💬 1054",
+      "ai_summary": "👍 486 | 💬 1344",
       "keywords": [
         "nvidia",
         "partners",
@@ -60,12 +60,32 @@
       "importance": 1.5
     },
     {
+      "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
+      "link": "https://www.solidot.org/story?sid=86063",
+      "summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowment)和盖茨基金会等美国最大的个人慈善组织。OpenAI 基金会手中拥有的现金仍然很少，2025 年初只有约 1400 万美元。今年 OpenAI 基金会扩大了员工规模，明确了其资助重点，其中包括疾病研究以及减轻 AI 发展所带来的负面影响。文件显示，去年 OpenAI 基金会向 200 多个机构提...",
+      "source": "Solidot",
+      "pub_date": "Thu, 03 Dec 2026 15:52:47 +0800",
+      "fetched_at": "2026-12-03T20:00:09.699631",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowme...",
+      "keywords": [
+        "openai",
+        "基金会拥有",
+        "亿美元资产",
+        "为美国资产最雄厚的慈善机构",
+        "去年完成了公司架构调整"
+      ],
+      "importance": 1.0
+    },
+    {
       "title": "亚马逊发布其首个开放权重模型 Ergo",
       "link": "https://www.solidot.org/story?sid=86048",
       "summary": "亚马逊发布其首个开放权重模型 Ergo，拥有 1.1 万亿个参数，专为长时程智能体任务设计。它使用的许可证禁止为绕过拒绝响应机制而修改模型权重。Ergo 针对亚马逊自研芯片及其 AI 系统进行了深度优化。当运行在亚马逊的 Trainium3 芯片以及使用 AWS AI 服务 Amazon Bedrock 时，每秒能输出逾 400 个 token。Ergo 模型还提供了一个加速模式（turbo mode），输出的 token 数能达到原来的五倍，从每秒 400 个提高到 2000 个是甚至 2200 个 token。AWS 芯片业务副总裁 Ron Diamant 表示 Ergo 可以与 Anth...",
       "source": "Solidot",
       "pub_date": "Wed, 02 Dec 2026 15:13:10 +0800",
-      "fetched_at": "2026-12-03T12:00:08.278917",
+      "fetched_at": "2026-12-03T20:00:09.701407",
       "categories": [
         "ai"
       ],
@@ -85,7 +105,7 @@
       "summary": "万亿参数，2200 Token/s",
       "source": "量子位",
       "pub_date": "Wed, 02 Dec 2026 06:22:10 +0000",
-      "fetched_at": "2026-12-03T12:00:08.634743",
+      "fetched_at": "2026-12-03T20:00:10.093078",
       "categories": [
         "ai"
       ],
@@ -100,24 +120,44 @@
       "importance": 1.0
     },
     {
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "summary": "👍 602 | 💬 389",
-      "source": "HackerNews",
-      "pub_date": "2026-12-03T04:28:54",
-      "fetched_at": "2026-12-03T12:00:21.409933",
+      "title": "中国游戏市场收入今年预计突破 3700 亿",
+      "link": "https://www.solidot.org/story?sid=86067",
+      "summary": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 3700 亿元，意味着同比增幅将超过 5%。报告指出，游戏产业的应用场景已从传统娱乐延伸至教育、医疗与助残等领域。例如中国游戏企业已开发出专为视障人士设计的游戏产品，包括《长空暗影》《荣耀战场》等，用户可通过声音完成游戏操作。报告预计，随着交互型 AI 游戏与世界模型技术持续发展，游戏将能为玩家提供更加丰...",
+      "source": "Solidot",
+      "pub_date": "Thu, 03 Dec 2026 18:06:45 +0800",
+      "fetched_at": "2026-12-03T20:00:09.698868",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 602 | 💬 389",
+      "ai_summary": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 370...",
       "keywords": [
-        "anthropic",
-        "and",
-        "openai",
-        "should",
-        "release"
+        "亿元",
+        "同比增长",
+        "中国游戏市场收入今年预计突破",
+        "根据本周二公布的",
+        "游戏科技创新发展报告"
       ],
-      "importance": 1.0
+      "importance": 0.5
+    },
+    {
+      "title": "Steam 11 月发行游戏逾半数使用生成式 AI",
+      "link": "https://www.solidot.org/story?sid=86066",
+      "summary": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了 2024 年全年的 2,323 款。45% 的游戏开发者将生成式 AI 用于文本和翻译，近三分之二将 AI 用于美术。2026 年至今使用 AI 的游戏比例为 43.6%，远高于 2025 年的 24.0% 和 2024 年的 13.4%。",
+      "source": "Solidot",
+      "pub_date": "Thu, 03 Dec 2026 17:41:36 +0800",
+      "fetched_at": "2026-12-03T20:00:09.699112",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了...",
+      "keywords": [
+        "ai",
+        "steam",
+        "年的",
+        "月发行游戏逾半数使用生成式",
+        "平台在"
+      ],
+      "importance": 0.5
     },
     {
       "title": "在 Steam 取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节",
@@ -125,7 +165,7 @@
       "summary": "在 Steam 宣布取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节。itch.io 允许开发者使用生成式 AI，但其平台的内容筛选机制比 Steam 更完善，允许玩家过滤掉此类内容。itch.io 的新品节将于明年 2 月底举行，要求参加该活动的游戏或者是未发布游戏，或者是已发布项目的重大更新如 Early Access 状态的游戏发布正式版。参加游戏在活动开始时必须处于可游玩状态，严禁提交由 AI 批量生成的低质量页面。",
       "source": "Solidot",
       "pub_date": "Wed, 02 Dec 2026 21:08:29 +0800",
-      "fetched_at": "2026-12-03T12:00:08.278099",
+      "fetched_at": "2026-12-03T20:00:09.700653",
       "categories": [
         "ai"
       ],
@@ -145,7 +185,7 @@
       "summary": "Michael Caine 爵士周二在伦敦去世，享年 93 岁。他的演艺生涯长达 60 年，出演过 160 部电影，早期的知名电影包括了《猛鹰突击兵团（The Eagle Has Landed）》、《汉娜姐妹（Hannah and Her Sisters ）》和《苹果酒屋法则（The Cider House Rules）》，后期以配角出演了克里斯托弗·诺兰执导的多部电影，其中包括《蝙蝠侠》系列、《盗梦空间》 和《星际穿越》等。他因为《汉娜姐妹》和《苹果酒屋法则》的表演两度荣获奥斯卡配角奖。Caine 于 1933 年 3 月 14 日出生在伦敦 Rotherhithe，母亲是女佣父亲是鱼场搬运...",
       "source": "Solidot",
       "pub_date": "Wed, 02 Dec 2026 13:48:30 +0800",
-      "fetched_at": "2026-12-03T12:00:08.279226",
+      "fetched_at": "2026-12-03T20:00:09.701697",
       "categories": [
         "ai"
       ],
@@ -160,157 +200,98 @@
       "importance": 0.5
     },
     {
-      "title": "Google 宣布扩大短信验证以解锁被封禁的账号",
-      "link": "https://www.solidot.org/story?sid=86043",
-      "summary": "众所周知，如果你的 Google 账号被自动系统错误封禁了，你很难从搜索巨人找到活人帮助解除封禁，除非你的遭遇辛运的通过社交媒体广泛传播，以至于传到了 Google 的员工或高管耳中。上周末的 Railway 的工程师 Noah Dunnagan 就是这一幸运儿。Dunnagan 猜测他的 Google 账号被封禁与使用 Google 的 AI 编程工具 Antigravity 有关。Google 听到之后立即采取了行动解除了封禁，同时否认与 Antigravity 相关。为了减少错误封杀，Google 宣布从 12 月 1 日起将扩大通过短信验证解除账户锁定的适用范围。但它没有披露更多细节。",
-      "source": "Solidot",
-      "pub_date": "Tue, 01 Dec 2026 21:10:07 +0800",
-      "fetched_at": "2026-12-03T12:00:08.279659",
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "link": "https://www.qbitai.com/2026/12/514545.html",
+      "summary": "AI数据行业的游戏规则变了",
+      "source": "量子位",
+      "pub_date": "Thu, 03 Dec 2026 06:41:33 +0000",
+      "fetched_at": "2026-12-03T20:00:10.092488",
       "categories": [
         "ai"
       ],
-      "ai_summary": "众所周知，如果你的 Google 账号被自动系统错误封禁了，你很难从搜索巨人找到活人帮助解除封禁，除非你的遭遇辛运的通过社交媒体广泛传播，以至于传到了 Google 的员工或高管耳中。上周末的 Railway 的工程师 Noah Dunnagan 就是这一幸运儿。Dunnagan 猜测他的 Goog...",
+      "ai_summary": "AI数据行业的游戏规则变了",
       "keywords": [
-        "google",
-        "dunnagan",
-        "antigravity",
-        "宣布扩大短信验证以解锁被封禁的账号",
-        "众所周知"
+        "对标",
+        "亿美元独角兽",
+        "mercor",
+        "高阶数据被中国玩家做成了",
+        "倍增长"
       ],
       "importance": 0.5
     },
     {
-      "title": "Anthropic 模型在基于格的后量子算法中发现弱点",
-      "link": "https://www.solidot.org/story?sid=86040",
-      "summary": "Anthropic 称其内部模型在基于格的后量子算法中发现了弱点。NIST 批准的后量子加密和签名算法有三种是基于格。后量子加密流行基于格的算法是因为寻找格上的最短向量被认为是计算机领域最困难的问题之一，至今没有经典或量子算法能在多项式时间内解决该问题。Anthropic 称其发现对现有的安全系统不构成实际威胁，但动摇了对基于格的算法的长期信心。Claude 最新模型在两种格算法 ML-KEM 和 ML-DSA 中发现了缺陷，其使用的一种算法在理论上能解决 ML-KEM 和 ML-DSA 的部分数学问题，但在实际中其运行速度要比现有的加密破解方法慢得多。",
-      "source": "Solidot",
-      "pub_date": "Tue, 01 Dec 2026 17:58:26 +0800",
-      "fetched_at": "2026-12-03T12:00:08.280075",
+      "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
+      "link": "https://www.qbitai.com/2026/12/514476.html",
+      "summary": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
+      "source": "量子位",
+      "pub_date": "Wed, 02 Dec 2026 06:36:55 +0000",
+      "fetched_at": "2026-12-03T20:00:10.092995",
       "categories": [
         "ai"
       ],
-      "ai_summary": "Anthropic 称其内部模型在基于格的后量子算法中发现了弱点。NIST 批准的后量子加密和签名算法有三种是基于格。后量子加密流行基于格的算法是因为寻找格上的最短向量被认为是计算机领域最困难的问题之一，至今没有经典或量子算法能在多项式时间内解决该问题。Anthropic 称其发现对现有的安全系统不...",
-      "keywords": [
-        "ml",
-        "anthropic",
-        "kem",
-        "dsa",
-        "模型在基于格的后量子算法中发现弱点"
-      ],
-      "importance": 0.5
-    },
-    {
-      "title": "亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软",
-      "link": "https://www.solidot.org/story?sid=86038",
-      "summary": "微软云业务部门 Azure 的营收占亚马逊 AWS 部门营收的比例从两年前的 58% 增至了如今的 72%，电商巨人因此决定直接挑战微软的核心产品 Word、Excel 和 PowerPoint，它透露了自己的字处理软件 Quick Docs 和电子表格 Quick Sheets。AWS 副总裁 Swami Sivasubramanian 透露这些应用是在 AI 智能体帮助下开发的。它们将提供在线版本，计划针对惠普设备推出原生版本。亚马逊与惠普合作在 AI PC 上本地运行较低需求的任务，将更复杂的请求发送至云端以降低运营成本。企业能为员工部署这些新应用，无需额外付费，但员工必须订阅 AWS ...",
-      "source": "Solidot",
-      "pub_date": "Tue, 01 Dec 2026 16:58:26 +0800",
-      "fetched_at": "2026-12-03T12:00:08.280231",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "微软云业务部门 Azure 的营收占亚马逊 AWS 部门营收的比例从两年前的 58% 增至了如今的 72%，电商巨人因此决定直接挑战微软的核心产品 Word、Excel 和 PowerPoint，它透露了自己的字处理软件 Quick Docs 和电子表格 Quick Sheets。AWS 副总裁 S...",
+      "ai_summary": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
       "keywords": [
         "ai",
-        "aws",
-        "quick",
-        "亚马逊透露",
-        "驱动的字处理和电子表格应用挑战微软"
-      ],
-      "importance": 0.5
-    },
-    {
-      "title": "洛杉矶联合学区禁用 Google AI 功能，考虑停止依靠 Google 产品",
-      "link": "https://www.solidot.org/story?sid=86036",
-      "summary": "洛杉矶联合学区（Los Angeles Unified School District）有大约 50 万名学生，出于对学生安全以及 AI 对学习影响的担忧，学区在学校配发的设备上暂时禁用了 Google 的 AI Overviews 功能。由于 Google拒绝将其搜索引擎与 AI 功能分开，包括洛杉矶联合学区在内的美国学区正在考虑完全抛弃 Google 产品。Google 迫使美国学区在限制学生使用 AI 和访问其搜索引擎之间做选择。洛杉矶联合学区首席信息官 Jack Kelanic 在 AI 专题会议上透露，学区在学年初已在配发给学生设备上禁用了 Google AI 模式，教育工作者和教职...",
-      "source": "Solidot",
-      "pub_date": "Tue, 01 Dec 2026 14:51:31 +0800",
-      "fetched_at": "2026-12-03T12:00:08.280520",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "洛杉矶联合学区（Los Angeles Unified School District）有大约 50 万名学生，出于对学生安全以及 AI 对学习影响的担忧，学区在学校配发的设备上暂时禁用了 Google 的 AI Overviews 功能。由于 Google拒绝将其搜索引擎与 AI 功能分开，包括洛...",
-      "keywords": [
-        "google",
-        "ai",
-        "功能",
-        "产品",
-        "洛杉矶联合学区禁用"
+        "matrix",
+        "os",
+        "物理",
+        "数据供应迈向规模化"
       ],
       "importance": 0.5
     }
   ],
   "latest": [
     {
-      "title": "Kagi Us-East4 Outage",
-      "link": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
-      "summary": "👍 99 | 💬 28",
+      "title": "Magical tales have a longer history than previously suspected: research (2016)",
+      "link": "https://www.smithsonianmag.com/smart-news/fairy-tales-could-be-older-ever-imagined-180957882/",
+      "summary": "👍 30 | 💬 27",
       "source": "HackerNews",
-      "pub_date": "2026-12-03T02:17:12",
-      "fetched_at": "2026-12-03T12:00:27.010387",
+      "pub_date": "2026-12-01T04:05:59",
+      "fetched_at": "2026-12-03T20:00:23.198702",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 99 | 💬 28",
+      "ai_summary": "👍 30 | 💬 27",
       "keywords": [
-        "kagi",
-        "us",
-        "east",
-        "outage"
+        "magical",
+        "tales",
+        "have",
+        "longer",
+        "history"
       ],
       "importance": 0
     },
     {
-      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
-      "link": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
-      "summary": "👍 165 | 💬 169",
+      "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
+      "link": "https://jiga.io/about-us/",
+      "summary": "👍 1 | 💬 0",
       "source": "HackerNews",
-      "pub_date": "2026-12-03T00:35:22",
-      "fetched_at": "2026-12-03T12:00:24.440017",
+      "pub_date": "2026-12-03T15:00:05",
+      "fetched_at": "2026-12-03T20:00:21.634282",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 165 | 💬 169",
+      "ai_summary": "👍 1 | 💬 0",
       "keywords": [
-        "home",
-        "suspected",
-        "of",
-        "hosting",
-        "north"
+        "jiga",
+        "yc",
+        "is",
+        "hiring",
+        "staff"
       ],
       "importance": 0
-    },
-    {
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "summary": "👍 602 | 💬 389",
-      "source": "HackerNews",
-      "pub_date": "2026-12-03T04:28:54",
-      "fetched_at": "2026-12-03T12:00:21.409933",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "👍 602 | 💬 389",
-      "keywords": [
-        "anthropic",
-        "and",
-        "openai",
-        "should",
-        "release"
-      ],
-      "importance": 1.0
     },
     {
       "title": "Nvidia partners with SpaceX to launch datacenters into space",
       "link": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "summary": "👍 356 | 💬 1054",
+      "summary": "👍 486 | 💬 1344",
       "source": "HackerNews",
       "pub_date": "2026-12-02T23:41:51",
-      "fetched_at": "2026-12-03T12:00:16.087165",
+      "fetched_at": "2026-12-03T20:00:17.638144",
       "categories": [
         "space"
       ],
-      "ai_summary": "👍 356 | 💬 1054",
+      "ai_summary": "👍 486 | 💬 1344",
       "keywords": [
         "nvidia",
         "partners",
@@ -323,14 +304,14 @@
     {
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "summary": "👍 539 | 💬 134",
+      "summary": "👍 850 | 💬 190",
       "source": "HackerNews",
       "pub_date": "2026-12-03T05:26:00",
-      "fetched_at": "2026-12-03T12:00:11.698955",
+      "fetched_at": "2026-12-03T20:00:14.599259",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 539 | 💬 134",
+      "ai_summary": "👍 850 | 💬 190",
       "keywords": [
         "wireguard",
         "post",
@@ -341,62 +322,22 @@
       "importance": 0
     },
     {
-      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-      "link": "https://www.qbitai.com/2026/12/514133.html",
-      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
-      "source": "量子位",
-      "pub_date": "Tue, 01 Dec 2026 09:25:58 +0000",
-      "fetched_at": "2026-12-03T12:00:08.635598",
+      "title": "Anatomy of an AI Kill Chain",
+      "link": "https://ai-killchain.airwars.org",
+      "summary": "👍 221 | 💬 136",
+      "source": "HackerNews",
+      "pub_date": "2026-12-03T16:18:38",
+      "fetched_at": "2026-12-03T20:00:11.921323",
       "categories": [
         "ai"
       ],
-      "ai_summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "ai_summary": "👍 221 | 💬 136",
       "keywords": [
-        "gpt",
-        "级视觉能力塞进",
-        "模型",
-        "百度开源新作卷疯了",
-        "梗图"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
-      "link": "https://www.qbitai.com/2026/12/514239.html",
-      "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
-      "source": "量子位",
-      "pub_date": "Tue, 01 Dec 2026 10:30:08 +0000",
-      "fetched_at": "2026-12-03T12:00:08.635444",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
-      "keywords": [
-        "自动驾驶大模型的六个问题",
-        "小米想明白了什么",
-        "深入解读小米自驾团队最新技术报告",
-        "drivefoundry",
-        "车上做决定和车下改模型"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-      "link": "https://www.qbitai.com/2026/12/514391.html",
-      "summary": "12月9日，锁定MEET2027智能未来大会",
-      "source": "量子位",
-      "pub_date": "Wed, 02 Dec 2026 03:17:08 +0000",
-      "fetched_at": "2026-12-03T12:00:08.635013",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "12月9日，锁定MEET2027智能未来大会",
-      "keywords": [
-        "倒计时",
-        "一年一度的",
+        "anatomy",
+        "of",
+        "an",
         "ai",
-        "年度大戏",
-        "不要错过"
+        "kill"
       ],
       "importance": 0
     },
@@ -406,7 +347,7 @@
       "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
       "source": "量子位",
       "pub_date": "Wed, 02 Dec 2026 06:04:44 +0000",
-      "fetched_at": "2026-12-03T12:00:08.634867",
+      "fetched_at": "2026-12-03T20:00:10.093158",
       "categories": [
         "ai"
       ],
@@ -426,7 +367,7 @@
       "summary": "万亿参数，2200 Token/s",
       "source": "量子位",
       "pub_date": "Wed, 02 Dec 2026 06:22:10 +0000",
-      "fetched_at": "2026-12-03T12:00:08.634743",
+      "fetched_at": "2026-12-03T20:00:10.093078",
       "categories": [
         "ai"
       ],
@@ -441,122 +382,82 @@
       "importance": 1.0
     },
     {
-      "title": "洛杉矶联合学区禁用 Google AI 功能，考虑停止依靠 Google 产品",
-      "link": "https://www.solidot.org/story?sid=86036",
-      "summary": "洛杉矶联合学区（Los Angeles Unified School District）有大约 50 万名学生，出于对学生安全以及 AI 对学习影响的担忧，学区在学校配发的设备上暂时禁用了 Google 的 AI Overviews 功能。由于 Google拒绝将其搜索引擎与 AI 功能分开，包括洛杉矶联合学区在内的美国学区正在考虑完全抛弃 Google 产品。Google 迫使美国学区在限制学生使用 AI 和访问其搜索引擎之间做选择。洛杉矶联合学区首席信息官 Jack Kelanic 在 AI 专题会议上透露，学区在学年初已在配发给学生设备上禁用了 Google AI 模式，教育工作者和教职...",
-      "source": "Solidot",
-      "pub_date": "Tue, 01 Dec 2026 14:51:31 +0800",
-      "fetched_at": "2026-12-03T12:00:08.280520",
+      "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
+      "link": "https://www.qbitai.com/2026/12/514476.html",
+      "summary": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
+      "source": "量子位",
+      "pub_date": "Wed, 02 Dec 2026 06:36:55 +0000",
+      "fetched_at": "2026-12-03T20:00:10.092995",
       "categories": [
         "ai"
       ],
-      "ai_summary": "洛杉矶联合学区（Los Angeles Unified School District）有大约 50 万名学生，出于对学生安全以及 AI 对学习影响的担忧，学区在学校配发的设备上暂时禁用了 Google 的 AI Overviews 功能。由于 Google拒绝将其搜索引擎与 AI 功能分开，包括洛...",
+      "ai_summary": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
       "keywords": [
-        "google",
         "ai",
-        "功能",
-        "产品",
-        "洛杉矶联合学区禁用"
+        "matrix",
+        "os",
+        "物理",
+        "数据供应迈向规模化"
       ],
       "importance": 0.5
     },
     {
-      "title": "由于 AI slop 大量涌入 Valve 取消明年 2 月的 Steam 新品节",
-      "link": "https://www.solidot.org/story?sid=86037",
-      "summary": "由于 AI slop 游戏大量涌入 Valve 宣布取消明年 2 月的 Steam 新品节。此前独立游戏开发者已经报告 Valve 的游戏审核流程出现了严重滞后，以前通常只需要 3-5 个工作日完成的审核如今需要数周时间。Valve 称正努力处理积压的审核请求，而举办新品节前后审核问题会更严重，因为为赶上新品节游戏开发者会递交大量 Demo。Valve 表示正投入更多时间进行改进，但这些措施无法在 2 月前准备就绪。Valve 还将增聘人员应对激增的审核。Valve 没有在公告里提及生成式 AI，但生成式 AI 显然是其新游戏激增的主要原因。2026 年 10 月的新品节包含了 7240 款游...",
-      "source": "Solidot",
-      "pub_date": "Tue, 01 Dec 2026 15:43:23 +0800",
-      "fetched_at": "2026-12-03T12:00:08.280371",
+      "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+      "link": "https://www.qbitai.com/2026/12/514512.html",
+      "summary": "一次性看懂中国人工智能的全貌",
+      "source": "量子位",
+      "pub_date": "Wed, 02 Dec 2026 09:03:48 +0000",
+      "fetched_at": "2026-12-03T20:00:10.092905",
       "categories": [
         "ai"
       ],
-      "ai_summary": "由于 AI slop 游戏大量涌入 Valve 宣布取消明年 2 月的 Steam 新品节。此前独立游戏开发者已经报告 Valve 的游戏审核流程出现了严重滞后，以前通常只需要 3-5 个工作日完成的审核如今需要数周时间。Valve 称正努力处理积压的审核请求，而举办新品节前后审核问题会更严重，因为...",
+      "ai_summary": "一次性看懂中国人工智能的全貌",
       "keywords": [
-        "valve",
+        "先把名单摆上桌",
+        "月的成都",
+        "藏着中国",
         "ai",
-        "由于",
-        "slop",
-        "月的"
+        "超硬的一张牌"
       ],
       "importance": 0
     },
     {
-      "title": "亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软",
-      "link": "https://www.solidot.org/story?sid=86038",
-      "summary": "微软云业务部门 Azure 的营收占亚马逊 AWS 部门营收的比例从两年前的 58% 增至了如今的 72%，电商巨人因此决定直接挑战微软的核心产品 Word、Excel 和 PowerPoint，它透露了自己的字处理软件 Quick Docs 和电子表格 Quick Sheets。AWS 副总裁 Swami Sivasubramanian 透露这些应用是在 AI 智能体帮助下开发的。它们将提供在线版本，计划针对惠普设备推出原生版本。亚马逊与惠普合作在 AI PC 上本地运行较低需求的任务，将更复杂的请求发送至云端以降低运营成本。企业能为员工部署这些新应用，无需额外付费，但员工必须订阅 AWS ...",
-      "source": "Solidot",
-      "pub_date": "Tue, 01 Dec 2026 16:58:26 +0800",
-      "fetched_at": "2026-12-03T12:00:08.280231",
+      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "link": "https://www.qbitai.com/2026/12/514522.html",
+      "summary": "人类不在，AI先替老马小播（ber）一会儿～",
+      "source": "量子位",
+      "pub_date": "Wed, 02 Dec 2026 13:14:04 +0000",
+      "fetched_at": "2026-12-03T20:00:10.092833",
       "categories": [
         "ai"
       ],
-      "ai_summary": "微软云业务部门 Azure 的营收占亚马逊 AWS 部门营收的比例从两年前的 58% 增至了如今的 72%，电商巨人因此决定直接挑战微软的核心产品 Word、Excel 和 PowerPoint，它透露了自己的字处理软件 Quick Docs 和电子表格 Quick Sheets。AWS 副总裁 S...",
+      "ai_summary": "人类不在，AI先替老马小播（ber）一会儿～",
       "keywords": [
         "ai",
-        "aws",
-        "quick",
-        "亚马逊透露",
-        "驱动的字处理和电子表格应用挑战微软"
-      ],
-      "importance": 0.5
-    },
-    {
-      "title": "Anthropic 模型在基于格的后量子算法中发现弱点",
-      "link": "https://www.solidot.org/story?sid=86040",
-      "summary": "Anthropic 称其内部模型在基于格的后量子算法中发现了弱点。NIST 批准的后量子加密和签名算法有三种是基于格。后量子加密流行基于格的算法是因为寻找格上的最短向量被认为是计算机领域最困难的问题之一，至今没有经典或量子算法能在多项式时间内解决该问题。Anthropic 称其发现对现有的安全系统不构成实际威胁，但动摇了对基于格的算法的长期信心。Claude 最新模型在两种格算法 ML-KEM 和 ML-DSA 中发现了缺陷，其使用的一种算法在理论上能解决 ML-KEM 和 ML-DSA 的部分数学问题，但在实际中其运行速度要比现有的加密破解方法慢得多。",
-      "source": "Solidot",
-      "pub_date": "Tue, 01 Dec 2026 17:58:26 +0800",
-      "fetched_at": "2026-12-03T12:00:08.280075",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "Anthropic 称其内部模型在基于格的后量子算法中发现了弱点。NIST 批准的后量子加密和签名算法有三种是基于格。后量子加密流行基于格的算法是因为寻找格上的最短向量被认为是计算机领域最困难的问题之一，至今没有经典或量子算法能在多项式时间内解决该问题。Anthropic 称其发现对现有的安全系统不...",
-      "keywords": [
-        "ml",
-        "anthropic",
-        "kem",
-        "dsa",
-        "模型在基于格的后量子算法中发现弱点"
-      ],
-      "importance": 0.5
-    },
-    {
-      "title": "牛津的 2026 年年度单词是 slopaganda",
-      "link": "https://www.solidot.org/story?sid=86041",
-      "summary": "2026 年的牛津年度单词是 slopaganda。牛津语言专家从四个候选单词——doomerism、microdrama、post-literate和 slopaganda——中间挑选出 slopaganda，它的定义是利用生成式 AI 制作、通过网络——尤其是社交媒体——广泛传播的低质量宣传内容。它由 slop 和 propaganda 两个单词组合而成。slopaganda 以前被用于比喻粗制滥造、缺乏深度思考与分析的内容。随着 AI 的兴起，这一单词被赋予了更具体的含义。2025 年底，三名研究人员重新引入 slopaganda 用于表示 AI 制作的低质量宣传内容。选择这一单词反映了...",
-      "source": "Solidot",
-      "pub_date": "Tue, 01 Dec 2026 20:49:07 +0800",
-      "fetched_at": "2026-12-03T12:00:08.279938",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "2026 年的牛津年度单词是 slopaganda。牛津语言专家从四个候选单词——doomerism、microdrama、post-literate和 slopaganda——中间挑选出 slopaganda，它的定义是利用生成式 AI 制作、通过网络——尤其是社交媒体——广泛传播的低质量宣传内容...",
-      "keywords": [
-        "slopaganda",
-        "ai",
-        "牛津的",
-        "年年度单词是",
-        "年的牛津年度单词是"
+        "刚刚",
+        "马斯克",
+        "fsd",
+        "直播打"
       ],
       "importance": 0
     },
     {
-      "title": "Google 宣布扩大短信验证以解锁被封禁的账号",
-      "link": "https://www.solidot.org/story?sid=86043",
-      "summary": "众所周知，如果你的 Google 账号被自动系统错误封禁了，你很难从搜索巨人找到活人帮助解除封禁，除非你的遭遇辛运的通过社交媒体广泛传播，以至于传到了 Google 的员工或高管耳中。上周末的 Railway 的工程师 Noah Dunnagan 就是这一幸运儿。Dunnagan 猜测他的 Google 账号被封禁与使用 Google 的 AI 编程工具 Antigravity 有关。Google 听到之后立即采取了行动解除了封禁，同时否认与 Antigravity 相关。为了减少错误封杀，Google 宣布从 12 月 1 日起将扩大通过短信验证解除账户锁定的适用范围。但它没有披露更多细节。",
-      "source": "Solidot",
-      "pub_date": "Tue, 01 Dec 2026 21:10:07 +0800",
-      "fetched_at": "2026-12-03T12:00:08.279659",
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "link": "https://www.qbitai.com/2026/12/514545.html",
+      "summary": "AI数据行业的游戏规则变了",
+      "source": "量子位",
+      "pub_date": "Thu, 03 Dec 2026 06:41:33 +0000",
+      "fetched_at": "2026-12-03T20:00:10.092488",
       "categories": [
         "ai"
       ],
-      "ai_summary": "众所周知，如果你的 Google 账号被自动系统错误封禁了，你很难从搜索巨人找到活人帮助解除封禁，除非你的遭遇辛运的通过社交媒体广泛传播，以至于传到了 Google 的员工或高管耳中。上周末的 Railway 的工程师 Noah Dunnagan 就是这一幸运儿。Dunnagan 猜测他的 Goog...",
+      "ai_summary": "AI数据行业的游戏规则变了",
       "keywords": [
-        "google",
-        "dunnagan",
-        "antigravity",
-        "宣布扩大短信验证以解锁被封禁的账号",
-        "众所周知"
+        "对标",
+        "亿美元独角兽",
+        "mercor",
+        "高阶数据被中国玩家做成了",
+        "倍增长"
       ],
       "importance": 0.5
     },
@@ -566,7 +467,7 @@
       "summary": "Michael Caine 爵士周二在伦敦去世，享年 93 岁。他的演艺生涯长达 60 年，出演过 160 部电影，早期的知名电影包括了《猛鹰突击兵团（The Eagle Has Landed）》、《汉娜姐妹（Hannah and Her Sisters ）》和《苹果酒屋法则（The Cider House Rules）》，后期以配角出演了克里斯托弗·诺兰执导的多部电影，其中包括《蝙蝠侠》系列、《盗梦空间》 和《星际穿越》等。他因为《汉娜姐妹》和《苹果酒屋法则》的表演两度荣获奥斯卡配角奖。Caine 于 1933 年 3 月 14 日出生在伦敦 Rotherhithe，母亲是女佣父亲是鱼场搬运...",
       "source": "Solidot",
       "pub_date": "Wed, 02 Dec 2026 13:48:30 +0800",
-      "fetched_at": "2026-12-03T12:00:08.279226",
+      "fetched_at": "2026-12-03T20:00:09.701697",
       "categories": [
         "ai"
       ],
@@ -586,7 +487,7 @@
       "summary": "亚马逊发布其首个开放权重模型 Ergo，拥有 1.1 万亿个参数，专为长时程智能体任务设计。它使用的许可证禁止为绕过拒绝响应机制而修改模型权重。Ergo 针对亚马逊自研芯片及其 AI 系统进行了深度优化。当运行在亚马逊的 Trainium3 芯片以及使用 AWS AI 服务 Amazon Bedrock 时，每秒能输出逾 400 个 token。Ergo 模型还提供了一个加速模式（turbo mode），输出的 token 数能达到原来的五倍，从每秒 400 个提高到 2000 个是甚至 2200 个 token。AWS 芯片业务副总裁 Ron Diamant 表示 Ergo 可以与 Anth...",
       "source": "Solidot",
       "pub_date": "Wed, 02 Dec 2026 15:13:10 +0800",
-      "fetched_at": "2026-12-03T12:00:08.278917",
+      "fetched_at": "2026-12-03T20:00:09.701407",
       "categories": [
         "ai"
       ],
@@ -606,7 +507,7 @@
       "summary": "在 Steam 宣布取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节。itch.io 允许开发者使用生成式 AI，但其平台的内容筛选机制比 Steam 更完善，允许玩家过滤掉此类内容。itch.io 的新品节将于明年 2 月底举行，要求参加该活动的游戏或者是未发布游戏，或者是已发布项目的重大更新如 Early Access 状态的游戏发布正式版。参加游戏在活动开始时必须处于可游玩状态，严禁提交由 AI 批量生成的低质量页面。",
       "source": "Solidot",
       "pub_date": "Wed, 02 Dec 2026 21:08:29 +0800",
-      "fetched_at": "2026-12-03T12:00:08.278099",
+      "fetched_at": "2026-12-03T20:00:09.700653",
       "categories": [
         "ai"
       ],
@@ -626,7 +527,7 @@
       "summary": "一项研究显示，人类教师在帮助学生解数学难题上优于 AI 工具。参与研究的学生年龄在 16-18 岁之间，来自一所英国的高中后两年制学院（sixth-form college），他们被要求在 20 分钟内完成一系列高难度数学题——问题难度特意设定在 A-level 标准之上。学生被随机分到三组，分别获得人类教师、AI 辅导工具 Khanmigo Lite，禁用 AI 功能的网络搜索引擎的帮助。人类教师和 AI 辅导工具均被要求不得直接给出答案，而是引导学生自行思考解决问题。结果显示，使用 AI 的学生投入的精力明显多于在人类教师指导下的学生；依赖网络搜索的学生则感到压力更大，尝试解答的题目数量也...",
       "source": "Solidot",
       "pub_date": "Wed, 02 Dec 2026 22:58:23 +0800",
-      "fetched_at": "2026-12-03T12:00:08.277939",
+      "fetched_at": "2026-12-03T20:00:09.700512",
       "categories": [
         "ai"
       ],
@@ -639,7 +540,67 @@
         "工具"
       ],
       "importance": 0
+    },
+    {
+      "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
+      "link": "https://www.solidot.org/story?sid=86063",
+      "summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowment)和盖茨基金会等美国最大的个人慈善组织。OpenAI 基金会手中拥有的现金仍然很少，2025 年初只有约 1400 万美元。今年 OpenAI 基金会扩大了员工规模，明确了其资助重点，其中包括疾病研究以及减轻 AI 发展所带来的负面影响。文件显示，去年 OpenAI 基金会向 200 多个机构提...",
+      "source": "Solidot",
+      "pub_date": "Thu, 03 Dec 2026 15:52:47 +0800",
+      "fetched_at": "2026-12-03T20:00:09.699631",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowme...",
+      "keywords": [
+        "openai",
+        "基金会拥有",
+        "亿美元资产",
+        "为美国资产最雄厚的慈善机构",
+        "去年完成了公司架构调整"
+      ],
+      "importance": 1.0
+    },
+    {
+      "title": "Steam 11 月发行游戏逾半数使用生成式 AI",
+      "link": "https://www.solidot.org/story?sid=86066",
+      "summary": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了 2024 年全年的 2,323 款。45% 的游戏开发者将生成式 AI 用于文本和翻译，近三分之二将 AI 用于美术。2026 年至今使用 AI 的游戏比例为 43.6%，远高于 2025 年的 24.0% 和 2024 年的 13.4%。",
+      "source": "Solidot",
+      "pub_date": "Thu, 03 Dec 2026 17:41:36 +0800",
+      "fetched_at": "2026-12-03T20:00:09.699112",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了...",
+      "keywords": [
+        "ai",
+        "steam",
+        "年的",
+        "月发行游戏逾半数使用生成式",
+        "平台在"
+      ],
+      "importance": 0.5
+    },
+    {
+      "title": "中国游戏市场收入今年预计突破 3700 亿",
+      "link": "https://www.solidot.org/story?sid=86067",
+      "summary": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 3700 亿元，意味着同比增幅将超过 5%。报告指出，游戏产业的应用场景已从传统娱乐延伸至教育、医疗与助残等领域。例如中国游戏企业已开发出专为视障人士设计的游戏产品，包括《长空暗影》《荣耀战场》等，用户可通过声音完成游戏操作。报告预计，随着交互型 AI 游戏与世界模型技术持续发展，游戏将能为玩家提供更加丰...",
+      "source": "Solidot",
+      "pub_date": "Thu, 03 Dec 2026 18:06:45 +0800",
+      "fetched_at": "2026-12-03T20:00:09.698868",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 370...",
+      "keywords": [
+        "亿元",
+        "同比增长",
+        "中国游戏市场收入今年预计突破",
+        "根据本周二公布的",
+        "游戏科技创新发展报告"
+      ],
+      "importance": 0.5
     }
   ],
-  "updated_at": "2026-12-03T12:00:29.191462"
+  "updated_at": "2026-12-03T20:00:24.768739"
 }

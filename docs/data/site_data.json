@@ -5,271 +5,254 @@
     "tagline": "Pulse from the stars, capturing every ripple of tech frontier.",
     "tagline_cn": "来自星辰的脉动，捕捉科技前沿每一丝波动。",
     "version": "2.0",
-    "last_update": "2026-12-04T12:00:35.356726",
-    "total_items": 11
+    "last_update": "2026-12-04T20:00:29.089926",
+    "total_items": 21
   },
   "categories": {
     "ai": {
       "name": "AI & LLM",
       "name_cn": "AI & 大模型",
       "emoji": "🤖",
-      "count": 11
+      "count": 16
     },
     "robotics": {
       "name": "Robotics",
       "name_cn": "具身智能",
       "emoji": "🦾",
-      "count": 0
+      "count": 3
     },
     "space": {
       "name": "Space",
       "name_cn": "航天",
       "emoji": "🚀",
-      "count": 0
+      "count": 3
     }
   },
   "stats": {
-    "total_items": 11,
-    "today_items": 11,
+    "total_items": 21,
+    "today_items": 21,
     "sources": {
-      "量子位": 6,
-      "HackerNews": 5
+      "Solidot": 8,
+      "量子位": 7,
+      "HackerNews": 6
     },
-    "last_update": "2026-12-04T12:00:35.356726"
+    "last_update": "2026-12-04T20:00:29.089926"
   },
   "trending": [
     {
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "link": "https://www.qbitai.com/2026/12/514404.html",
-      "summary": "万亿参数，2200 Token/s",
-      "source": "量子位",
-      "pub_date": "Wed, 02 Dec 2026 06:22:10 +0000",
-      "fetched_at": "2026-12-04T12:00:21.152633",
+      "title": "比特币币值跌至 5 万美元",
+      "link": "https://www.solidot.org/story?sid=86075",
+      "summary": "NSA 等机构以及 OpenAI、Anthropic、Google 和微软等公司都在呼吁立即转向后量子加密，引发了公众对目前使用的加密系统存在弱点的担忧，在此背景下加密货币比特币跌至了两年来的最低点。比特币币值跌至 5 万美元左右。美国白宫表示，SpaceX、Google、Meta、英伟达、OpenAI 和Anthropic 的代表与特朗普政府的 AI 特别工作组进行了会晤，讨论了相关技术协议的细节。这些公司同意“在 2026 年 12 月 31 日前组建内部团队，聘请外部审计机构，以监测模型安全性”。该协议的签署方还承诺建立内部技术管控机制，确保模型安全。",
+      "source": "Solidot",
+      "pub_date": "Fri, 04 Dec 2026 15:53:51 +0800",
+      "fetched_at": "2026-12-04T20:00:12.335337",
       "categories": [
-        "ai"
+        "ai",
+        "space"
       ],
-      "ai_summary": "万亿参数，2200 Token/s",
+      "ai_summary": "NSA 等机构以及 OpenAI、Anthropic、Google 和微软等公司都在呼吁立即转向后量子加密，引发了公众对目前使用的加密系统存在弱点的担忧，在此背景下加密货币比特币跌至了两年来的最低点。比特币币值跌至 5 万美元左右。美国白宫表示，SpaceX、Google、Meta、英伟达、Open...",
       "keywords": [
-        "刚刚",
-        "云计算一哥",
-        "首个开源大模型发布",
-        "有美版",
-        "deepseek"
+        "比特币币值跌至",
+        "openai",
+        "anthropic",
+        "google",
+        "万美元"
+      ],
+      "importance": 4.0
+    },
+    {
+      "title": "亚马逊与 Blue Origin 签订 120 次发射合同",
+      "link": "https://www.solidot.org/story?sid=86068",
+      "summary": "Jeff Bezos 的亚马逊与其私人火箭公司 Blue Origin 周四签订了 120 次发射合同，计划将逾 5000 颗亚马逊下一代宽带卫星送入轨道。发射计划将始于 2029 年，首先是使用现有的 New Glenn 7×2 火箭执行 50 次发射，然后是使用尚未经过飞行测试的更强大的新火箭 New Glenn 9×4 执行 70 次发射。亚马逊此前已经预订了逾 100 次的火箭发射合同，签订的火箭公司包括了 ULA、欧洲阿丽亚娜，以及 Blue Origin 和 SpaceX，这些发射合同将把逾 3200 颗宽带卫星送入轨道，建立亚马逊第一代 LEO 宽带卫星星座。最新的合同旨在建立第...",
+      "source": "Solidot",
+      "pub_date": "Thu, 03 Dec 2026 21:09:46 +0800",
+      "fetched_at": "2026-12-04T20:00:12.337098",
+      "categories": [
+        "space"
+      ],
+      "ai_summary": "Jeff Bezos 的亚马逊与其私人火箭公司 Blue Origin 周四签订了 120 次发射合同，计划将逾 5000 颗亚马逊下一代宽带卫星送入轨道。发射计划将始于 2029 年，首先是使用现有的 New Glenn 7×2 火箭执行 50 次发射，然后是使用尚未经过飞行测试的更强大的新火箭 ...",
+      "keywords": [
+        "blue",
+        "origin",
+        "次发射合同",
+        "new",
+        "glenn"
       ],
       "importance": 1.0
     },
     {
-      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
-      "link": "https://www.qbitai.com/2026/12/514545.html",
-      "summary": "AI数据行业的游戏规则变了",
-      "source": "量子位",
-      "pub_date": "Thu, 03 Dec 2026 06:41:33 +0000",
-      "fetched_at": "2026-12-04T12:00:21.151524",
+      "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
+      "link": "https://www.solidot.org/story?sid=86063",
+      "summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowment)和盖茨基金会等美国最大的个人慈善组织。OpenAI 基金会手中拥有的现金仍然很少，2025 年初只有约 1400 万美元。今年 OpenAI 基金会扩大了员工规模，明确了其资助重点，其中包括疾病研究以及减轻 AI 发展所带来的负面影响。文件显示，去年 OpenAI 基金会向 200 多个机构提...",
+      "source": "Solidot",
+      "pub_date": "Thu, 03 Dec 2026 15:52:47 +0800",
+      "fetched_at": "2026-12-04T20:00:12.338339",
       "categories": [
         "ai"
       ],
-      "ai_summary": "AI数据行业的游戏规则变了",
+      "ai_summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowme...",
       "keywords": [
-        "对标",
-        "亿美元独角兽",
-        "mercor",
-        "高阶数据被中国玩家做成了",
-        "倍增长"
+        "openai",
+        "基金会拥有",
+        "亿美元资产",
+        "为美国资产最雄厚的慈善机构",
+        "去年完成了公司架构调整"
+      ],
+      "importance": 1.0
+    },
+    {
+      "title": "工信部起草人形机器人人机关系伦理标准",
+      "link": "https://www.solidot.org/story?sid=86074",
+      "summary": "工信部发布了关于公开征求《人形机器人 电气安全要求》等 9 项强制性国家标准制修订计划项目意见的公示，其中一个标准是关于人形机器人的伦理设计要求，该标准旨在遏制人类与人形机器人之间的过度情感陪伴，机器人需定期提醒用户它并非人类，在与人类进行身体接触前征得用户同意。新标准还要求设置一键关闭情感模式的功能，要求基本的安全与陪伴功能保持免费，不设任何付费门槛。中国是全球最大的人形机器人生产国，预计今年产量将超过 10 万台。起草新标准的单位就包含了人形机器人公司如宇树科技。",
+      "source": "Solidot",
+      "pub_date": "Fri, 04 Dec 2026 15:33:24 +0800",
+      "fetched_at": "2026-12-04T20:00:12.335591",
+      "categories": [
+        "robotics"
+      ],
+      "ai_summary": "工信部发布了关于公开征求《人形机器人 电气安全要求》等 9 项强制性国家标准制修订计划项目意见的公示，其中一个标准是关于人形机器人的伦理设计要求，该标准旨在遏制人类与人形机器人之间的过度情感陪伴，机器人需定期提醒用户它并非人类，在与人类进行身体接触前征得用户同意。新标准还要求设置一键关闭情感模式的功...",
+      "keywords": [
+        "工信部起草人形机器人人机关系伦理标准",
+        "工信部发布了关于公开征求",
+        "人形机器人",
+        "电气安全要求",
+        "项强制性国家标准制修订计划项目意见的公示"
       ],
       "importance": 0.5
     },
     {
-      "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
-      "link": "https://www.qbitai.com/2026/12/514476.html",
-      "summary": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
-      "source": "量子位",
-      "pub_date": "Wed, 02 Dec 2026 06:36:55 +0000",
-      "fetched_at": "2026-12-04T12:00:21.152498",
+      "title": "中国游戏市场收入今年预计突破 3700 亿",
+      "link": "https://www.solidot.org/story?sid=86067",
+      "summary": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 3700 亿元，意味着同比增幅将超过 5%。报告指出，游戏产业的应用场景已从传统娱乐延伸至教育、医疗与助残等领域。例如中国游戏企业已开发出专为视障人士设计的游戏产品，包括《长空暗影》《荣耀战场》等，用户可通过声音完成游戏操作。报告预计，随着交互型 AI 游戏与世界模型技术持续发展，游戏将能为玩家提供更加丰...",
+      "source": "Solidot",
+      "pub_date": "Thu, 03 Dec 2026 18:06:45 +0800",
+      "fetched_at": "2026-12-04T20:00:12.337356",
       "categories": [
         "ai"
       ],
-      "ai_summary": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
+      "ai_summary": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 370...",
       "keywords": [
-        "ai",
-        "matrix",
-        "os",
-        "物理",
-        "数据供应迈向规模化"
+        "亿元",
+        "同比增长",
+        "中国游戏市场收入今年预计突破",
+        "根据本周二公布的",
+        "游戏科技创新发展报告"
       ],
       "importance": 0.5
     },
     {
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-      "link": "https://www.qbitai.com/2026/12/514400.html",
-      "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
-      "source": "量子位",
-      "pub_date": "Wed, 02 Dec 2026 06:04:44 +0000",
-      "fetched_at": "2026-12-04T12:00:21.152755",
+      "title": "Steam 11 月发行游戏逾半数使用生成式 AI",
+      "link": "https://www.solidot.org/story?sid=86066",
+      "summary": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了 2024 年全年的 2,323 款。45% 的游戏开发者将生成式 AI 用于文本和翻译，近三分之二将 AI 用于美术。2026 年至今使用 AI 的游戏比例为 43.6%，远高于 2025 年的 24.0% 和 2024 年的 13.4%。",
+      "source": "Solidot",
+      "pub_date": "Thu, 03 Dec 2026 17:41:36 +0800",
+      "fetched_at": "2026-12-04T20:00:12.337599",
       "categories": [
         "ai"
       ],
-      "ai_summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+      "ai_summary": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了...",
       "keywords": [
-        "omai",
-        "联汇再获资本青睐完成新一轮融资",
-        "加速领跑物理",
         "ai",
-        "基础模型"
+        "steam",
+        "年的",
+        "月发行游戏逾半数使用生成式",
+        "平台在"
       ],
       "importance": 0.5
     },
     {
-      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
-      "link": "https://www.qbitai.com/2026/12/514522.html",
-      "summary": "人类不在，AI先替老马小播（ber）一会儿～",
+      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+      "link": "https://www.qbitai.com/2026/12/514888.html",
+      "summary": "让认知与“感知行动”高效协作",
       "source": "量子位",
-      "pub_date": "Wed, 02 Dec 2026 13:14:04 +0000",
-      "fetched_at": "2026-12-04T12:00:21.152224",
+      "pub_date": "Fri, 04 Dec 2026 01:39:44 +0000",
+      "fetched_at": "2026-12-04T20:00:12.693169",
+      "categories": [
+        "robotics"
+      ],
+      "ai_summary": "让认知与“感知行动”高效协作",
+      "keywords": [
+        "认知成本降低",
+        "长程任务成功率达",
+        "腾讯具身智能最新成果",
+        "apexio",
+        "发布"
+      ],
+      "importance": 0.5
+    },
+    {
+      "title": "亚马逊限制销售 AI 玩具",
+      "link": "https://www.solidot.org/story?sid=86077",
+      "summary": "在多项调查发现 AI 玩具会向儿童提供危险或性暗示信息之后，亚马逊宣布 AI 儿童玩具在其平台上架前需通过 一个旨在增强安全性的预审批要求。AI 玩具商家必须先提供证据证明该玩具：(1)符合相关隐私保护法律和适合儿童年龄的设计规范，（2）具备儿童安全与隐私保护功能，如专为儿童设计的内容过滤机制、允许对儿童的活动、限制及内容进行管控的家长控制功能，以及允许家长审核和删除其子女个人数据的功能。亚马逊表示新政策适用于面向 14 岁以下儿童、利用生成式 AI 根据儿童的语音、文字、绘画、照片或手势，生成全新的、非重复性响应或内容的产品。",
+      "source": "Solidot",
+      "pub_date": "Fri, 04 Dec 2026 17:31:26 +0800",
+      "fetched_at": "2026-12-04T20:00:12.334859",
       "categories": [
         "ai"
       ],
-      "ai_summary": "人类不在，AI先替老马小播（ber）一会儿～",
+      "ai_summary": "在多项调查发现 AI 玩具会向儿童提供危险或性暗示信息之后，亚马逊宣布 AI 儿童玩具在其平台上架前需通过 一个旨在增强安全性的预审批要求。AI 玩具商家必须先提供证据证明该玩具：(1)符合相关隐私保护法律和适合儿童年龄的设计规范，（2）具备儿童安全与隐私保护功能，如专为儿童设计的内容过滤机制、允许...",
       "keywords": [
         "ai",
-        "刚刚",
-        "马斯克",
-        "fsd",
-        "直播打"
+        "亚马逊限制销售",
+        "玩具",
+        "在多项调查发现",
+        "玩具会向儿童提供危险或性暗示信息之后"
       ],
       "importance": 0
     },
     {
-      "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
-      "link": "https://www.qbitai.com/2026/12/514512.html",
-      "summary": "一次性看懂中国人工智能的全貌",
+      "title": "DARPA 测试轨道装配和制造",
+      "link": "https://www.solidot.org/story?sid=86070",
+      "summary": "上周末发射的 Northrop Grumman CRS-25 商业补给任务搭载了 DARPA 资助的一项化学实验，旨在验证在太空中制造材料的可行性。任务名称是 Novel Orbital and Moon Manufacturing, Materials and Mass-efficient Design，缩写 NOM4D。项目的核心目标是实现太空超大型结构的建造。所谓超大型结构指的是长度超过 100 米。要建造此类结构，要么采用折叠方式，要么进行多次发射；但两种方案都受到火箭整流罩尺寸的限制。DARPA 于 五年前启动了 NOM4D 项目，旨在为太空中的材料加工、制造和设计提供概念验证。迄今...",
+      "source": "Solidot",
+      "pub_date": "Thu, 03 Dec 2026 22:00:58 +0800",
+      "fetched_at": "2026-12-04T20:00:12.336608",
+      "categories": [
+        "space"
+      ],
+      "ai_summary": "上周末发射的 Northrop Grumman CRS-25 商业补给任务搭载了 DARPA 资助的一项化学实验，旨在验证在太空中制造材料的可行性。任务名称是 Novel Orbital and Moon Manufacturing, Materials and Mass-efficient Des...",
+      "keywords": [
+        "darpa",
+        "and",
+        "nom",
+        "测试轨道装配和制造",
+        "上周末发射的"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "link": "https://www.qbitai.com/2026/12/515018.html",
+      "summary": "",
       "source": "量子位",
-      "pub_date": "Wed, 02 Dec 2026 09:03:48 +0000",
-      "fetched_at": "2026-12-04T12:00:21.152353",
+      "pub_date": "Fri, 04 Dec 2026 06:37:47 +0000",
+      "fetched_at": "2026-12-04T20:00:12.692421",
       "categories": [
         "ai"
       ],
-      "ai_summary": "一次性看懂中国人工智能的全貌",
+      "ai_summary": "",
       "keywords": [
-        "先把名单摆上桌",
-        "月的成都",
-        "藏着中国",
-        "ai",
-        "超硬的一张牌"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "I quit big tech to build with AI",
-      "link": "https://drawsolve.com/blog/building-with-ai",
-      "summary": "👍 216 | 💬 137",
-      "source": "HackerNews",
-      "pub_date": "2026-12-04T08:55:48",
-      "fetched_at": "2026-12-04T12:00:22.301924",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "👍 216 | 💬 137",
-      "keywords": [
-        "quit",
-        "big",
-        "tech",
-        "to",
-        "build"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "Rex is now available to everyone",
-      "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "summary": "👍 722 | 💬 247",
-      "source": "HackerNews",
-      "pub_date": "2026-12-04T01:20:53",
-      "fetched_at": "2026-12-04T12:00:25.038164",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "👍 722 | 💬 247",
-      "keywords": [
-        "rex",
-        "is",
-        "now",
-        "available",
-        "to"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "link": "https://tailscale.com/blog/pqc-key-exchange",
-      "summary": "👍 352 | 💬 60",
-      "source": "HackerNews",
-      "pub_date": "2026-12-04T02:29:02",
-      "fetched_at": "2026-12-04T12:00:25.562746",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "👍 352 | 💬 60",
-      "keywords": [
-        "post",
-        "quantum",
-        "key",
-        "exchange",
-        "in"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-      "link": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-      "summary": "👍 188 | 💬 104",
-      "source": "HackerNews",
-      "pub_date": "2026-12-03T05:04:24",
-      "fetched_at": "2026-12-04T12:00:29.711447",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "👍 188 | 💬 104",
-      "keywords": [
-        "man",
-        "hooks",
-        "up",
-        "his",
-        "jeep"
+        "奥特曼马斯克握手言和",
+        "grok",
+        "build",
+        "重获全系",
+        "gpt"
       ],
       "importance": 0
     }
   ],
   "latest": [
     {
-      "title": "Personal Finance in Claude",
-      "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "summary": "👍 91 | 💬 110",
-      "source": "HackerNews",
-      "pub_date": "2026-12-04T08:23:05",
-      "fetched_at": "2026-12-04T12:00:32.690139",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "👍 91 | 💬 110",
-      "keywords": [
-        "personal",
-        "finance",
-        "in",
-        "claude"
-      ],
-      "importance": 0
-    },
-    {
       "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
       "link": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-      "summary": "👍 188 | 💬 104",
+      "summary": "👍 232 | 💬 123",
       "source": "HackerNews",
       "pub_date": "2026-12-03T05:04:24",
-      "fetched_at": "2026-12-04T12:00:29.711447",
+      "fetched_at": "2026-12-04T20:00:29.044749",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 188 | 💬 104",
+      "ai_summary": "👍 232 | 💬 123",
       "keywords": [
         "man",
         "hooks",
@@ -280,16 +263,34 @@
       "importance": 0
     },
     {
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "link": "https://tailscale.com/blog/pqc-key-exchange",
-      "summary": "👍 352 | 💬 60",
+      "title": "Plain Text Accounting",
+      "link": "https://plaintextaccounting.org/",
+      "summary": "👍 36 | 💬 4",
       "source": "HackerNews",
-      "pub_date": "2026-12-04T02:29:02",
-      "fetched_at": "2026-12-04T12:00:25.562746",
+      "pub_date": "2026-12-04T12:29:23",
+      "fetched_at": "2026-12-04T20:00:28.058492",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 352 | 💬 60",
+      "ai_summary": "👍 36 | 💬 4",
+      "keywords": [
+        "plain",
+        "text",
+        "accounting"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "link": "https://tailscale.com/blog/pqc-key-exchange",
+      "summary": "👍 448 | 💬 80",
+      "source": "HackerNews",
+      "pub_date": "2026-12-04T02:29:02",
+      "fetched_at": "2026-12-04T20:00:24.221276",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "👍 448 | 💬 80",
       "keywords": [
         "post",
         "quantum",
@@ -300,16 +301,36 @@
       "importance": 0
     },
     {
-      "title": "Rex is now available to everyone",
-      "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "summary": "👍 722 | 💬 247",
+      "title": "Intellectual Debt After Generative AI",
+      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "summary": "👍 200 | 💬 178",
       "source": "HackerNews",
-      "pub_date": "2026-12-04T01:20:53",
-      "fetched_at": "2026-12-04T12:00:25.038164",
+      "pub_date": "2026-12-04T15:24:44",
+      "fetched_at": "2026-12-04T20:00:19.886277",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 722 | 💬 247",
+      "ai_summary": "👍 200 | 💬 178",
+      "keywords": [
+        "intellectual",
+        "debt",
+        "after",
+        "generative",
+        "ai"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "Rex is now available to everyone",
+      "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "summary": "👍 908 | 💬 303",
+      "source": "HackerNews",
+      "pub_date": "2026-12-04T01:20:53",
+      "fetched_at": "2026-12-04T20:00:18.313582",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "👍 908 | 💬 303",
       "keywords": [
         "rex",
         "is",
@@ -322,14 +343,14 @@
     {
       "title": "I quit big tech to build with AI",
       "link": "https://drawsolve.com/blog/building-with-ai",
-      "summary": "👍 216 | 💬 137",
+      "summary": "👍 641 | 💬 312",
       "source": "HackerNews",
       "pub_date": "2026-12-04T08:55:48",
-      "fetched_at": "2026-12-04T12:00:22.301924",
+      "fetched_at": "2026-12-04T20:00:16.504383",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 216 | 💬 137",
+      "ai_summary": "👍 641 | 💬 312",
       "keywords": [
         "quit",
         "big",
@@ -340,125 +361,284 @@
       "importance": 0
     },
     {
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-      "link": "https://www.qbitai.com/2026/12/514400.html",
-      "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+      "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+      "link": "https://www.qbitai.com/2026/12/514845.html",
+      "summary": "奇点真的存在",
       "source": "量子位",
-      "pub_date": "Wed, 02 Dec 2026 06:04:44 +0000",
-      "fetched_at": "2026-12-04T12:00:21.152755",
+      "pub_date": "Thu, 03 Dec 2026 13:39:44 +0000",
+      "fetched_at": "2026-12-04T20:00:12.693253",
       "categories": [
         "ai"
       ],
-      "ai_summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+      "ai_summary": "奇点真的存在",
       "keywords": [
-        "omai",
-        "联汇再获资本青睐完成新一轮融资",
-        "加速领跑物理",
+        "顶级黑客认输",
         "ai",
-        "基础模型"
+        "现在比我更聪明",
+        "梁文锋会是这个时代的英雄",
+        "奇点真的存在"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+      "link": "https://www.qbitai.com/2026/12/514860.html",
+      "summary": "",
+      "source": "量子位",
+      "pub_date": "Thu, 03 Dec 2026 13:41:53 +0000",
+      "fetched_at": "2026-12-04T20:00:12.693178",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "",
+      "keywords": [
+        "claude",
+        "又攻克数十年数学悬案",
+        "希尔伯特空间不变子空间问题告破"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+      "link": "https://www.qbitai.com/2026/12/514888.html",
+      "summary": "让认知与“感知行动”高效协作",
+      "source": "量子位",
+      "pub_date": "Fri, 04 Dec 2026 01:39:44 +0000",
+      "fetched_at": "2026-12-04T20:00:12.693169",
+      "categories": [
+        "robotics"
+      ],
+      "ai_summary": "让认知与“感知行动”高效协作",
+      "keywords": [
+        "认知成本降低",
+        "长程任务成功率达",
+        "腾讯具身智能最新成果",
+        "apexio",
+        "发布"
       ],
       "importance": 0.5
     },
     {
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "link": "https://www.qbitai.com/2026/12/514404.html",
-      "summary": "万亿参数，2200 Token/s",
+      "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+      "link": "https://www.qbitai.com/2026/12/514914.html",
+      "summary": "许华哲创业最新交卷",
       "source": "量子位",
-      "pub_date": "Wed, 02 Dec 2026 06:22:10 +0000",
-      "fetched_at": "2026-12-04T12:00:21.152633",
+      "pub_date": "Fri, 04 Dec 2026 03:23:36 +0000",
+      "fetched_at": "2026-12-04T20:00:12.693092",
+      "categories": [
+        "robotics"
+      ],
+      "ai_summary": "许华哲创业最新交卷",
+      "keywords": [
+        "登顶",
+        "robocurve",
+        "具身模型实测榜",
+        "来自破壳机器人的",
+        "poke"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "link": "https://www.qbitai.com/2026/12/514926.html",
+      "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+      "source": "量子位",
+      "pub_date": "Fri, 04 Dec 2026 03:57:24 +0000",
+      "fetched_at": "2026-12-04T20:00:12.693018",
       "categories": [
         "ai"
       ],
-      "ai_summary": "万亿参数，2200 Token/s",
+      "ai_summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
       "keywords": [
-        "刚刚",
-        "云计算一哥",
-        "首个开源大模型发布",
-        "有美版",
-        "deepseek"
+        "aicon",
+        "北京",
+        "agent",
+        "开幕在即",
+        "ai"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "link": "https://www.qbitai.com/2026/12/514978.html",
+      "summary": "全组共用一个AI同事，超丝滑！",
+      "source": "量子位",
+      "pub_date": "Fri, 04 Dec 2026 06:30:35 +0000",
+      "fetched_at": "2026-12-04T20:00:12.692566",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "全组共用一个AI同事，超丝滑！",
+      "keywords": [
+        "ai",
+        "豆包工作",
+        "同事来了",
+        "进通讯录",
+        "走审批"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "link": "https://www.qbitai.com/2026/12/515018.html",
+      "summary": "",
+      "source": "量子位",
+      "pub_date": "Fri, 04 Dec 2026 06:37:47 +0000",
+      "fetched_at": "2026-12-04T20:00:12.692421",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "",
+      "keywords": [
+        "奥特曼马斯克握手言和",
+        "grok",
+        "build",
+        "重获全系",
+        "gpt"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
+      "link": "https://www.solidot.org/story?sid=86063",
+      "summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowment)和盖茨基金会等美国最大的个人慈善组织。OpenAI 基金会手中拥有的现金仍然很少，2025 年初只有约 1400 万美元。今年 OpenAI 基金会扩大了员工规模，明确了其资助重点，其中包括疾病研究以及减轻 AI 发展所带来的负面影响。文件显示，去年 OpenAI 基金会向 200 多个机构提...",
+      "source": "Solidot",
+      "pub_date": "Thu, 03 Dec 2026 15:52:47 +0800",
+      "fetched_at": "2026-12-04T20:00:12.338339",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowme...",
+      "keywords": [
+        "openai",
+        "基金会拥有",
+        "亿美元资产",
+        "为美国资产最雄厚的慈善机构",
+        "去年完成了公司架构调整"
       ],
       "importance": 1.0
     },
     {
-      "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
-      "link": "https://www.qbitai.com/2026/12/514476.html",
-      "summary": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
-      "source": "量子位",
-      "pub_date": "Wed, 02 Dec 2026 06:36:55 +0000",
-      "fetched_at": "2026-12-04T12:00:21.152498",
+      "title": "Steam 11 月发行游戏逾半数使用生成式 AI",
+      "link": "https://www.solidot.org/story?sid=86066",
+      "summary": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了 2024 年全年的 2,323 款。45% 的游戏开发者将生成式 AI 用于文本和翻译，近三分之二将 AI 用于美术。2026 年至今使用 AI 的游戏比例为 43.6%，远高于 2025 年的 24.0% 和 2024 年的 13.4%。",
+      "source": "Solidot",
+      "pub_date": "Thu, 03 Dec 2026 17:41:36 +0800",
+      "fetched_at": "2026-12-04T20:00:12.337599",
       "categories": [
         "ai"
       ],
-      "ai_summary": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
+      "ai_summary": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了...",
       "keywords": [
         "ai",
-        "matrix",
-        "os",
-        "物理",
-        "数据供应迈向规模化"
+        "steam",
+        "年的",
+        "月发行游戏逾半数使用生成式",
+        "平台在"
       ],
       "importance": 0.5
     },
     {
-      "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
-      "link": "https://www.qbitai.com/2026/12/514512.html",
-      "summary": "一次性看懂中国人工智能的全貌",
-      "source": "量子位",
-      "pub_date": "Wed, 02 Dec 2026 09:03:48 +0000",
-      "fetched_at": "2026-12-04T12:00:21.152353",
+      "title": "中国游戏市场收入今年预计突破 3700 亿",
+      "link": "https://www.solidot.org/story?sid=86067",
+      "summary": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 3700 亿元，意味着同比增幅将超过 5%。报告指出，游戏产业的应用场景已从传统娱乐延伸至教育、医疗与助残等领域。例如中国游戏企业已开发出专为视障人士设计的游戏产品，包括《长空暗影》《荣耀战场》等，用户可通过声音完成游戏操作。报告预计，随着交互型 AI 游戏与世界模型技术持续发展，游戏将能为玩家提供更加丰...",
+      "source": "Solidot",
+      "pub_date": "Thu, 03 Dec 2026 18:06:45 +0800",
+      "fetched_at": "2026-12-04T20:00:12.337356",
       "categories": [
         "ai"
       ],
-      "ai_summary": "一次性看懂中国人工智能的全貌",
+      "ai_summary": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 370...",
       "keywords": [
-        "先把名单摆上桌",
-        "月的成都",
-        "藏着中国",
-        "ai",
-        "超硬的一张牌"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
-      "link": "https://www.qbitai.com/2026/12/514522.html",
-      "summary": "人类不在，AI先替老马小播（ber）一会儿～",
-      "source": "量子位",
-      "pub_date": "Wed, 02 Dec 2026 13:14:04 +0000",
-      "fetched_at": "2026-12-04T12:00:21.152224",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "人类不在，AI先替老马小播（ber）一会儿～",
-      "keywords": [
-        "ai",
-        "刚刚",
-        "马斯克",
-        "fsd",
-        "直播打"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
-      "link": "https://www.qbitai.com/2026/12/514545.html",
-      "summary": "AI数据行业的游戏规则变了",
-      "source": "量子位",
-      "pub_date": "Thu, 03 Dec 2026 06:41:33 +0000",
-      "fetched_at": "2026-12-04T12:00:21.151524",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "AI数据行业的游戏规则变了",
-      "keywords": [
-        "对标",
-        "亿美元独角兽",
-        "mercor",
-        "高阶数据被中国玩家做成了",
-        "倍增长"
+        "亿元",
+        "同比增长",
+        "中国游戏市场收入今年预计突破",
+        "根据本周二公布的",
+        "游戏科技创新发展报告"
       ],
       "importance": 0.5
+    },
+    {
+      "title": "亚马逊与 Blue Origin 签订 120 次发射合同",
+      "link": "https://www.solidot.org/story?sid=86068",
+      "summary": "Jeff Bezos 的亚马逊与其私人火箭公司 Blue Origin 周四签订了 120 次发射合同，计划将逾 5000 颗亚马逊下一代宽带卫星送入轨道。发射计划将始于 2029 年，首先是使用现有的 New Glenn 7×2 火箭执行 50 次发射，然后是使用尚未经过飞行测试的更强大的新火箭 New Glenn 9×4 执行 70 次发射。亚马逊此前已经预订了逾 100 次的火箭发射合同，签订的火箭公司包括了 ULA、欧洲阿丽亚娜，以及 Blue Origin 和 SpaceX，这些发射合同将把逾 3200 颗宽带卫星送入轨道，建立亚马逊第一代 LEO 宽带卫星星座。最新的合同旨在建立第...",
+      "source": "Solidot",
+      "pub_date": "Thu, 03 Dec 2026 21:09:46 +0800",
+      "fetched_at": "2026-12-04T20:00:12.337098",
+      "categories": [
+        "space"
+      ],
+      "ai_summary": "Jeff Bezos 的亚马逊与其私人火箭公司 Blue Origin 周四签订了 120 次发射合同，计划将逾 5000 颗亚马逊下一代宽带卫星送入轨道。发射计划将始于 2029 年，首先是使用现有的 New Glenn 7×2 火箭执行 50 次发射，然后是使用尚未经过飞行测试的更强大的新火箭 ...",
+      "keywords": [
+        "blue",
+        "origin",
+        "次发射合同",
+        "new",
+        "glenn"
+      ],
+      "importance": 1.0
+    },
+    {
+      "title": "DARPA 测试轨道装配和制造",
+      "link": "https://www.solidot.org/story?sid=86070",
+      "summary": "上周末发射的 Northrop Grumman CRS-25 商业补给任务搭载了 DARPA 资助的一项化学实验，旨在验证在太空中制造材料的可行性。任务名称是 Novel Orbital and Moon Manufacturing, Materials and Mass-efficient Design，缩写 NOM4D。项目的核心目标是实现太空超大型结构的建造。所谓超大型结构指的是长度超过 100 米。要建造此类结构，要么采用折叠方式，要么进行多次发射；但两种方案都受到火箭整流罩尺寸的限制。DARPA 于 五年前启动了 NOM4D 项目，旨在为太空中的材料加工、制造和设计提供概念验证。迄今...",
+      "source": "Solidot",
+      "pub_date": "Thu, 03 Dec 2026 22:00:58 +0800",
+      "fetched_at": "2026-12-04T20:00:12.336608",
+      "categories": [
+        "space"
+      ],
+      "ai_summary": "上周末发射的 Northrop Grumman CRS-25 商业补给任务搭载了 DARPA 资助的一项化学实验，旨在验证在太空中制造材料的可行性。任务名称是 Novel Orbital and Moon Manufacturing, Materials and Mass-efficient Des...",
+      "keywords": [
+        "darpa",
+        "and",
+        "nom",
+        "测试轨道装配和制造",
+        "上周末发射的"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "工信部起草人形机器人人机关系伦理标准",
+      "link": "https://www.solidot.org/story?sid=86074",
+      "summary": "工信部发布了关于公开征求《人形机器人 电气安全要求》等 9 项强制性国家标准制修订计划项目意见的公示，其中一个标准是关于人形机器人的伦理设计要求，该标准旨在遏制人类与人形机器人之间的过度情感陪伴，机器人需定期提醒用户它并非人类，在与人类进行身体接触前征得用户同意。新标准还要求设置一键关闭情感模式的功能，要求基本的安全与陪伴功能保持免费，不设任何付费门槛。中国是全球最大的人形机器人生产国，预计今年产量将超过 10 万台。起草新标准的单位就包含了人形机器人公司如宇树科技。",
+      "source": "Solidot",
+      "pub_date": "Fri, 04 Dec 2026 15:33:24 +0800",
+      "fetched_at": "2026-12-04T20:00:12.335591",
+      "categories": [
+        "robotics"
+      ],
+      "ai_summary": "工信部发布了关于公开征求《人形机器人 电气安全要求》等 9 项强制性国家标准制修订计划项目意见的公示，其中一个标准是关于人形机器人的伦理设计要求，该标准旨在遏制人类与人形机器人之间的过度情感陪伴，机器人需定期提醒用户它并非人类，在与人类进行身体接触前征得用户同意。新标准还要求设置一键关闭情感模式的功...",
+      "keywords": [
+        "工信部起草人形机器人人机关系伦理标准",
+        "工信部发布了关于公开征求",
+        "人形机器人",
+        "电气安全要求",
+        "项强制性国家标准制修订计划项目意见的公示"
+      ],
+      "importance": 0.5
+    },
+    {
+      "title": "比特币币值跌至 5 万美元",
+      "link": "https://www.solidot.org/story?sid=86075",
+      "summary": "NSA 等机构以及 OpenAI、Anthropic、Google 和微软等公司都在呼吁立即转向后量子加密，引发了公众对目前使用的加密系统存在弱点的担忧，在此背景下加密货币比特币跌至了两年来的最低点。比特币币值跌至 5 万美元左右。美国白宫表示，SpaceX、Google、Meta、英伟达、OpenAI 和Anthropic 的代表与特朗普政府的 AI 特别工作组进行了会晤，讨论了相关技术协议的细节。这些公司同意“在 2026 年 12 月 31 日前组建内部团队，聘请外部审计机构，以监测模型安全性”。该协议的签署方还承诺建立内部技术管控机制，确保模型安全。",
+      "source": "Solidot",
+      "pub_date": "Fri, 04 Dec 2026 15:53:51 +0800",
+      "fetched_at": "2026-12-04T20:00:12.335337",
+      "categories": [
+        "ai",
+        "space"
+      ],
+      "ai_summary": "NSA 等机构以及 OpenAI、Anthropic、Google 和微软等公司都在呼吁立即转向后量子加密，引发了公众对目前使用的加密系统存在弱点的担忧，在此背景下加密货币比特币跌至了两年来的最低点。比特币币值跌至 5 万美元左右。美国白宫表示，SpaceX、Google、Meta、英伟达、Open...",
+      "keywords": [
+        "比特币币值跌至",
+        "openai",
+        "anthropic",
+        "google",
+        "万美元"
+      ],
+      "importance": 4.0
     }
   ],
-  "updated_at": "2026-12-04T12:00:35.356726"
+  "updated_at": "2026-12-04T20:00:29.089926"
 }

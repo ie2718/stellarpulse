@@ -5,15 +5,15 @@
     "tagline": "Pulse from the stars, capturing every ripple of tech frontier.",
     "tagline_cn": "来自星辰的脉动，捕捉科技前沿每一丝波动。",
     "version": "2.0",
-    "last_update": "2026-12-04T08:00:24.381265",
-    "total_items": 17
+    "last_update": "2026-12-04T12:00:35.356726",
+    "total_items": 11
   },
   "categories": {
     "ai": {
       "name": "AI & LLM",
       "name_cn": "AI & 大模型",
       "emoji": "🤖",
-      "count": 15
+      "count": 11
     },
     "robotics": {
       "name": "Robotics",
@@ -25,67 +25,26 @@
       "name": "Space",
       "name_cn": "航天",
       "emoji": "🚀",
-      "count": 2
+      "count": 0
     }
   },
   "stats": {
-    "total_items": 17,
-    "today_items": 17,
+    "total_items": 11,
+    "today_items": 11,
     "sources": {
-      "Solidot": 7,
       "量子位": 6,
-      "HackerNews": 4
+      "HackerNews": 5
     },
-    "last_update": "2026-12-04T08:00:24.381265"
+    "last_update": "2026-12-04T12:00:35.356726"
   },
   "trending": [
-    {
-      "title": "亚马逊与 Blue Origin 签订 120 次发射合同",
-      "link": "https://www.solidot.org/story?sid=86068",
-      "summary": "Jeff Bezos 的亚马逊与其私人火箭公司 Blue Origin 周四签订了 120 次发射合同，计划将逾 5000 颗亚马逊下一代宽带卫星送入轨道。发射计划将始于 2029 年，首先是使用现有的 New Glenn 7×2 火箭执行 50 次发射，然后是使用尚未经过飞行测试的更强大的新火箭 New Glenn 9×4 执行 70 次发射。亚马逊此前已经预订了逾 100 次的火箭发射合同，签订的火箭公司包括了 ULA、欧洲阿丽亚娜，以及 Blue Origin 和 SpaceX，这些发射合同将把逾 3200 颗宽带卫星送入轨道，建立亚马逊第一代 LEO 宽带卫星星座。最新的合同旨在建立第...",
-      "source": "Solidot",
-      "pub_date": "Thu, 03 Dec 2026 21:09:46 +0800",
-      "fetched_at": "2026-12-04T08:00:12.214750",
-      "categories": [
-        "space"
-      ],
-      "ai_summary": "Jeff Bezos 的亚马逊与其私人火箭公司 Blue Origin 周四签订了 120 次发射合同，计划将逾 5000 颗亚马逊下一代宽带卫星送入轨道。发射计划将始于 2029 年，首先是使用现有的 New Glenn 7×2 火箭执行 50 次发射，然后是使用尚未经过飞行测试的更强大的新火箭 ...",
-      "keywords": [
-        "blue",
-        "origin",
-        "次发射合同",
-        "new",
-        "glenn"
-      ],
-      "importance": 1.0
-    },
-    {
-      "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
-      "link": "https://www.solidot.org/story?sid=86063",
-      "summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowment)和盖茨基金会等美国最大的个人慈善组织。OpenAI 基金会手中拥有的现金仍然很少，2025 年初只有约 1400 万美元。今年 OpenAI 基金会扩大了员工规模，明确了其资助重点，其中包括疾病研究以及减轻 AI 发展所带来的负面影响。文件显示，去年 OpenAI 基金会向 200 多个机构提...",
-      "source": "Solidot",
-      "pub_date": "Thu, 03 Dec 2026 15:52:47 +0800",
-      "fetched_at": "2026-12-04T08:00:12.216411",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowme...",
-      "keywords": [
-        "openai",
-        "基金会拥有",
-        "亿美元资产",
-        "为美国资产最雄厚的慈善机构",
-        "去年完成了公司架构调整"
-      ],
-      "importance": 1.0
-    },
     {
       "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
       "link": "https://www.qbitai.com/2026/12/514404.html",
       "summary": "万亿参数，2200 Token/s",
       "source": "量子位",
       "pub_date": "Wed, 02 Dec 2026 06:22:10 +0000",
-      "fetched_at": "2026-12-04T08:00:12.576220",
+      "fetched_at": "2026-12-04T12:00:21.152633",
       "categories": [
         "ai"
       ],
@@ -100,72 +59,12 @@
       "importance": 1.0
     },
     {
-      "title": "中国游戏市场收入今年预计突破 3700 亿",
-      "link": "https://www.solidot.org/story?sid=86067",
-      "summary": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 3700 亿元，意味着同比增幅将超过 5%。报告指出，游戏产业的应用场景已从传统娱乐延伸至教育、医疗与助残等领域。例如中国游戏企业已开发出专为视障人士设计的游戏产品，包括《长空暗影》《荣耀战场》等，用户可通过声音完成游戏操作。报告预计，随着交互型 AI 游戏与世界模型技术持续发展，游戏将能为玩家提供更加丰...",
-      "source": "Solidot",
-      "pub_date": "Thu, 03 Dec 2026 18:06:45 +0800",
-      "fetched_at": "2026-12-04T08:00:12.215402",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 370...",
-      "keywords": [
-        "亿元",
-        "同比增长",
-        "中国游戏市场收入今年预计突破",
-        "根据本周二公布的",
-        "游戏科技创新发展报告"
-      ],
-      "importance": 0.5
-    },
-    {
-      "title": "Steam 11 月发行游戏逾半数使用生成式 AI",
-      "link": "https://www.solidot.org/story?sid=86066",
-      "summary": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了 2024 年全年的 2,323 款。45% 的游戏开发者将生成式 AI 用于文本和翻译，近三分之二将 AI 用于美术。2026 年至今使用 AI 的游戏比例为 43.6%，远高于 2025 年的 24.0% 和 2024 年的 13.4%。",
-      "source": "Solidot",
-      "pub_date": "Thu, 03 Dec 2026 17:41:36 +0800",
-      "fetched_at": "2026-12-04T08:00:12.215766",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了...",
-      "keywords": [
-        "ai",
-        "steam",
-        "年的",
-        "月发行游戏逾半数使用生成式",
-        "平台在"
-      ],
-      "importance": 0.5
-    },
-    {
-      "title": "在 Steam 取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节",
-      "link": "https://www.solidot.org/story?sid=86055",
-      "summary": "在 Steam 宣布取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节。itch.io 允许开发者使用生成式 AI，但其平台的内容筛选机制比 Steam 更完善，允许玩家过滤掉此类内容。itch.io 的新品节将于明年 2 月底举行，要求参加该活动的游戏或者是未发布游戏，或者是已发布项目的重大更新如 Early Access 状态的游戏发布正式版。参加游戏在活动开始时必须处于可游玩状态，严禁提交由 AI 批量生成的低质量页面。",
-      "source": "Solidot",
-      "pub_date": "Wed, 02 Dec 2026 21:08:29 +0800",
-      "fetched_at": "2026-12-04T08:00:12.217733",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "在 Steam 宣布取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节。itch.io 允许开发者使用生成式 AI，但其平台的内容筛选机制比 Steam 更完善，允许玩家过滤掉此类内容。itch.io 的新品节将于明年 2 月底举行，要求参加该活动的游戏或者是未发布游戏，...",
-      "keywords": [
-        "itch",
-        "io",
-        "steam",
-        "月的新品节后",
-        "独立游戏商店"
-      ],
-      "importance": 0.5
-    },
-    {
       "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
       "link": "https://www.qbitai.com/2026/12/514545.html",
       "summary": "AI数据行业的游戏规则变了",
       "source": "量子位",
       "pub_date": "Thu, 03 Dec 2026 06:41:33 +0000",
-      "fetched_at": "2026-12-04T08:00:12.575434",
+      "fetched_at": "2026-12-04T12:00:21.151524",
       "categories": [
         "ai"
       ],
@@ -185,7 +84,7 @@
       "summary": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
       "source": "量子位",
       "pub_date": "Wed, 02 Dec 2026 06:36:55 +0000",
-      "fetched_at": "2026-12-04T08:00:12.576140",
+      "fetched_at": "2026-12-04T12:00:21.152498",
       "categories": [
         "ai"
       ],
@@ -205,7 +104,7 @@
       "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
       "source": "量子位",
       "pub_date": "Wed, 02 Dec 2026 06:04:44 +0000",
-      "fetched_at": "2026-12-04T08:00:12.576309",
+      "fetched_at": "2026-12-04T12:00:21.152755",
       "categories": [
         "ai"
       ],
@@ -220,58 +119,157 @@
       "importance": 0.5
     },
     {
-      "title": "DARPA 测试轨道装配和制造",
-      "link": "https://www.solidot.org/story?sid=86070",
-      "summary": "上周末发射的 Northrop Grumman CRS-25 商业补给任务搭载了 DARPA 资助的一项化学实验，旨在验证在太空中制造材料的可行性。任务名称是 Novel Orbital and Moon Manufacturing, Materials and Mass-efficient Design，缩写 NOM4D。项目的核心目标是实现太空超大型结构的建造。所谓超大型结构指的是长度超过 100 米。要建造此类结构，要么采用折叠方式，要么进行多次发射；但两种方案都受到火箭整流罩尺寸的限制。DARPA 于 五年前启动了 NOM4D 项目，旨在为太空中的材料加工、制造和设计提供概念验证。迄今...",
-      "source": "Solidot",
-      "pub_date": "Thu, 03 Dec 2026 22:00:58 +0800",
-      "fetched_at": "2026-12-04T08:00:12.214154",
+      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "link": "https://www.qbitai.com/2026/12/514522.html",
+      "summary": "人类不在，AI先替老马小播（ber）一会儿～",
+      "source": "量子位",
+      "pub_date": "Wed, 02 Dec 2026 13:14:04 +0000",
+      "fetched_at": "2026-12-04T12:00:21.152224",
       "categories": [
-        "space"
+        "ai"
       ],
-      "ai_summary": "上周末发射的 Northrop Grumman CRS-25 商业补给任务搭载了 DARPA 资助的一项化学实验，旨在验证在太空中制造材料的可行性。任务名称是 Novel Orbital and Moon Manufacturing, Materials and Mass-efficient Des...",
+      "ai_summary": "人类不在，AI先替老马小播（ber）一会儿～",
       "keywords": [
-        "darpa",
-        "and",
-        "nom",
-        "测试轨道装配和制造",
-        "上周末发射的"
+        "ai",
+        "刚刚",
+        "马斯克",
+        "fsd",
+        "直播打"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+      "link": "https://www.qbitai.com/2026/12/514512.html",
+      "summary": "一次性看懂中国人工智能的全貌",
+      "source": "量子位",
+      "pub_date": "Wed, 02 Dec 2026 09:03:48 +0000",
+      "fetched_at": "2026-12-04T12:00:21.152353",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "一次性看懂中国人工智能的全貌",
+      "keywords": [
+        "先把名单摆上桌",
+        "月的成都",
+        "藏着中国",
+        "ai",
+        "超硬的一张牌"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "link": "https://drawsolve.com/blog/building-with-ai",
+      "summary": "👍 216 | 💬 137",
+      "source": "HackerNews",
+      "pub_date": "2026-12-04T08:55:48",
+      "fetched_at": "2026-12-04T12:00:22.301924",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "👍 216 | 💬 137",
+      "keywords": [
+        "quit",
+        "big",
+        "tech",
+        "to",
+        "build"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "Rex is now available to everyone",
+      "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "summary": "👍 722 | 💬 247",
+      "source": "HackerNews",
+      "pub_date": "2026-12-04T01:20:53",
+      "fetched_at": "2026-12-04T12:00:25.038164",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "👍 722 | 💬 247",
+      "keywords": [
+        "rex",
+        "is",
+        "now",
+        "available",
+        "to"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "link": "https://tailscale.com/blog/pqc-key-exchange",
+      "summary": "👍 352 | 💬 60",
+      "source": "HackerNews",
+      "pub_date": "2026-12-04T02:29:02",
+      "fetched_at": "2026-12-04T12:00:25.562746",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "👍 352 | 💬 60",
+      "keywords": [
+        "post",
+        "quantum",
+        "key",
+        "exchange",
+        "in"
+      ],
+      "importance": 0
+    },
+    {
+      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+      "link": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "summary": "👍 188 | 💬 104",
+      "source": "HackerNews",
+      "pub_date": "2026-12-03T05:04:24",
+      "fetched_at": "2026-12-04T12:00:29.711447",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "👍 188 | 💬 104",
+      "keywords": [
+        "man",
+        "hooks",
+        "up",
+        "his",
+        "jeep"
       ],
       "importance": 0
     }
   ],
   "latest": [
     {
-      "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-      "summary": "👍 205 | 💬 161",
+      "title": "Personal Finance in Claude",
+      "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "summary": "👍 91 | 💬 110",
       "source": "HackerNews",
-      "pub_date": "2026-12-04T04:58:47",
-      "fetched_at": "2026-12-04T08:00:22.747682",
+      "pub_date": "2026-12-04T08:23:05",
+      "fetched_at": "2026-12-04T12:00:32.690139",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 205 | 💬 161",
+      "ai_summary": "👍 91 | 💬 110",
       "keywords": [
-        "redmond",
-        "wa",
-        "police",
-        "secretly",
-        "implemented"
+        "personal",
+        "finance",
+        "in",
+        "claude"
       ],
       "importance": 0
     },
     {
-      "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
       "link": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-      "summary": "👍 138 | 💬 82",
+      "summary": "👍 188 | 💬 104",
       "source": "HackerNews",
       "pub_date": "2026-12-03T05:04:24",
-      "fetched_at": "2026-12-04T08:00:19.982613",
+      "fetched_at": "2026-12-04T12:00:29.711447",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 138 | 💬 82",
+      "ai_summary": "👍 188 | 💬 104",
       "keywords": [
         "man",
         "hooks",
@@ -284,14 +282,14 @@
     {
       "title": "Post-quantum key exchange in Tailscale v1.106",
       "link": "https://tailscale.com/blog/pqc-key-exchange",
-      "summary": "👍 252 | 💬 42",
+      "summary": "👍 352 | 💬 60",
       "source": "HackerNews",
       "pub_date": "2026-12-04T02:29:02",
-      "fetched_at": "2026-12-04T08:00:17.110236",
+      "fetched_at": "2026-12-04T12:00:25.562746",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 252 | 💬 42",
+      "ai_summary": "👍 352 | 💬 60",
       "keywords": [
         "post",
         "quantum",
@@ -304,14 +302,14 @@
     {
       "title": "Rex is now available to everyone",
       "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "summary": "👍 575 | 💬 218",
+      "summary": "👍 722 | 💬 247",
       "source": "HackerNews",
       "pub_date": "2026-12-04T01:20:53",
-      "fetched_at": "2026-12-04T08:00:16.431482",
+      "fetched_at": "2026-12-04T12:00:25.038164",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 575 | 💬 218",
+      "ai_summary": "👍 722 | 💬 247",
       "keywords": [
         "rex",
         "is",
@@ -322,12 +320,32 @@
       "importance": 0
     },
     {
+      "title": "I quit big tech to build with AI",
+      "link": "https://drawsolve.com/blog/building-with-ai",
+      "summary": "👍 216 | 💬 137",
+      "source": "HackerNews",
+      "pub_date": "2026-12-04T08:55:48",
+      "fetched_at": "2026-12-04T12:00:22.301924",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "👍 216 | 💬 137",
+      "keywords": [
+        "quit",
+        "big",
+        "tech",
+        "to",
+        "build"
+      ],
+      "importance": 0
+    },
+    {
       "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
       "link": "https://www.qbitai.com/2026/12/514400.html",
       "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
       "source": "量子位",
       "pub_date": "Wed, 02 Dec 2026 06:04:44 +0000",
-      "fetched_at": "2026-12-04T08:00:12.576309",
+      "fetched_at": "2026-12-04T12:00:21.152755",
       "categories": [
         "ai"
       ],
@@ -347,7 +365,7 @@
       "summary": "万亿参数，2200 Token/s",
       "source": "量子位",
       "pub_date": "Wed, 02 Dec 2026 06:22:10 +0000",
-      "fetched_at": "2026-12-04T08:00:12.576220",
+      "fetched_at": "2026-12-04T12:00:21.152633",
       "categories": [
         "ai"
       ],
@@ -367,7 +385,7 @@
       "summary": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
       "source": "量子位",
       "pub_date": "Wed, 02 Dec 2026 06:36:55 +0000",
-      "fetched_at": "2026-12-04T08:00:12.576140",
+      "fetched_at": "2026-12-04T12:00:21.152498",
       "categories": [
         "ai"
       ],
@@ -387,7 +405,7 @@
       "summary": "一次性看懂中国人工智能的全貌",
       "source": "量子位",
       "pub_date": "Wed, 02 Dec 2026 09:03:48 +0000",
-      "fetched_at": "2026-12-04T08:00:12.576039",
+      "fetched_at": "2026-12-04T12:00:21.152353",
       "categories": [
         "ai"
       ],
@@ -407,7 +425,7 @@
       "summary": "人类不在，AI先替老马小播（ber）一会儿～",
       "source": "量子位",
       "pub_date": "Wed, 02 Dec 2026 13:14:04 +0000",
-      "fetched_at": "2026-12-04T08:00:12.575922",
+      "fetched_at": "2026-12-04T12:00:21.152224",
       "categories": [
         "ai"
       ],
@@ -427,7 +445,7 @@
       "summary": "AI数据行业的游戏规则变了",
       "source": "量子位",
       "pub_date": "Thu, 03 Dec 2026 06:41:33 +0000",
-      "fetched_at": "2026-12-04T08:00:12.575434",
+      "fetched_at": "2026-12-04T12:00:21.151524",
       "categories": [
         "ai"
       ],
@@ -440,147 +458,7 @@
         "倍增长"
       ],
       "importance": 0.5
-    },
-    {
-      "title": "在 Steam 取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节",
-      "link": "https://www.solidot.org/story?sid=86055",
-      "summary": "在 Steam 宣布取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节。itch.io 允许开发者使用生成式 AI，但其平台的内容筛选机制比 Steam 更完善，允许玩家过滤掉此类内容。itch.io 的新品节将于明年 2 月底举行，要求参加该活动的游戏或者是未发布游戏，或者是已发布项目的重大更新如 Early Access 状态的游戏发布正式版。参加游戏在活动开始时必须处于可游玩状态，严禁提交由 AI 批量生成的低质量页面。",
-      "source": "Solidot",
-      "pub_date": "Wed, 02 Dec 2026 21:08:29 +0800",
-      "fetched_at": "2026-12-04T08:00:12.217733",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "在 Steam 宣布取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节。itch.io 允许开发者使用生成式 AI，但其平台的内容筛选机制比 Steam 更完善，允许玩家过滤掉此类内容。itch.io 的新品节将于明年 2 月底举行，要求参加该活动的游戏或者是未发布游戏，...",
-      "keywords": [
-        "itch",
-        "io",
-        "steam",
-        "月的新品节后",
-        "独立游戏商店"
-      ],
-      "importance": 0.5
-    },
-    {
-      "title": "教师在帮助学生解难题上优于 AI",
-      "link": "https://www.solidot.org/story?sid=86056",
-      "summary": "一项研究显示，人类教师在帮助学生解数学难题上优于 AI 工具。参与研究的学生年龄在 16-18 岁之间，来自一所英国的高中后两年制学院（sixth-form college），他们被要求在 20 分钟内完成一系列高难度数学题——问题难度特意设定在 A-level 标准之上。学生被随机分到三组，分别获得人类教师、AI 辅导工具 Khanmigo Lite，禁用 AI 功能的网络搜索引擎的帮助。人类教师和 AI 辅导工具均被要求不得直接给出答案，而是引导学生自行思考解决问题。结果显示，使用 AI 的学生投入的精力明显多于在人类教师指导下的学生；依赖网络搜索的学生则感到压力更大，尝试解答的题目数量也...",
-      "source": "Solidot",
-      "pub_date": "Wed, 02 Dec 2026 22:58:23 +0800",
-      "fetched_at": "2026-12-04T08:00:12.217584",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "一项研究显示，人类教师在帮助学生解数学难题上优于 AI 工具。参与研究的学生年龄在 16-18 岁之间，来自一所英国的高中后两年制学院（sixth-form college），他们被要求在 20 分钟内完成一系列高难度数学题——问题难度特意设定在 A-level 标准之上。学生被随机分到三组，分别获...",
-      "keywords": [
-        "ai",
-        "教师在帮助学生解难题上优于",
-        "一项研究显示",
-        "人类教师在帮助学生解数学难题上优于",
-        "工具"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
-      "link": "https://www.solidot.org/story?sid=86063",
-      "summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowment)和盖茨基金会等美国最大的个人慈善组织。OpenAI 基金会手中拥有的现金仍然很少，2025 年初只有约 1400 万美元。今年 OpenAI 基金会扩大了员工规模，明确了其资助重点，其中包括疾病研究以及减轻 AI 发展所带来的负面影响。文件显示，去年 OpenAI 基金会向 200 多个机构提...",
-      "source": "Solidot",
-      "pub_date": "Thu, 03 Dec 2026 15:52:47 +0800",
-      "fetched_at": "2026-12-04T08:00:12.216411",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowme...",
-      "keywords": [
-        "openai",
-        "基金会拥有",
-        "亿美元资产",
-        "为美国资产最雄厚的慈善机构",
-        "去年完成了公司架构调整"
-      ],
-      "importance": 1.0
-    },
-    {
-      "title": "Steam 11 月发行游戏逾半数使用生成式 AI",
-      "link": "https://www.solidot.org/story?sid=86066",
-      "summary": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了 2024 年全年的 2,323 款。45% 的游戏开发者将生成式 AI 用于文本和翻译，近三分之二将 AI 用于美术。2026 年至今使用 AI 的游戏比例为 43.6%，远高于 2025 年的 24.0% 和 2024 年的 13.4%。",
-      "source": "Solidot",
-      "pub_date": "Thu, 03 Dec 2026 17:41:36 +0800",
-      "fetched_at": "2026-12-04T08:00:12.215766",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了...",
-      "keywords": [
-        "ai",
-        "steam",
-        "年的",
-        "月发行游戏逾半数使用生成式",
-        "平台在"
-      ],
-      "importance": 0.5
-    },
-    {
-      "title": "中国游戏市场收入今年预计突破 3700 亿",
-      "link": "https://www.solidot.org/story?sid=86067",
-      "summary": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 3700 亿元，意味着同比增幅将超过 5%。报告指出，游戏产业的应用场景已从传统娱乐延伸至教育、医疗与助残等领域。例如中国游戏企业已开发出专为视障人士设计的游戏产品，包括《长空暗影》《荣耀战场》等，用户可通过声音完成游戏操作。报告预计，随着交互型 AI 游戏与世界模型技术持续发展，游戏将能为玩家提供更加丰...",
-      "source": "Solidot",
-      "pub_date": "Thu, 03 Dec 2026 18:06:45 +0800",
-      "fetched_at": "2026-12-04T08:00:12.215402",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 370...",
-      "keywords": [
-        "亿元",
-        "同比增长",
-        "中国游戏市场收入今年预计突破",
-        "根据本周二公布的",
-        "游戏科技创新发展报告"
-      ],
-      "importance": 0.5
-    },
-    {
-      "title": "亚马逊与 Blue Origin 签订 120 次发射合同",
-      "link": "https://www.solidot.org/story?sid=86068",
-      "summary": "Jeff Bezos 的亚马逊与其私人火箭公司 Blue Origin 周四签订了 120 次发射合同，计划将逾 5000 颗亚马逊下一代宽带卫星送入轨道。发射计划将始于 2029 年，首先是使用现有的 New Glenn 7×2 火箭执行 50 次发射，然后是使用尚未经过飞行测试的更强大的新火箭 New Glenn 9×4 执行 70 次发射。亚马逊此前已经预订了逾 100 次的火箭发射合同，签订的火箭公司包括了 ULA、欧洲阿丽亚娜，以及 Blue Origin 和 SpaceX，这些发射合同将把逾 3200 颗宽带卫星送入轨道，建立亚马逊第一代 LEO 宽带卫星星座。最新的合同旨在建立第...",
-      "source": "Solidot",
-      "pub_date": "Thu, 03 Dec 2026 21:09:46 +0800",
-      "fetched_at": "2026-12-04T08:00:12.214750",
-      "categories": [
-        "space"
-      ],
-      "ai_summary": "Jeff Bezos 的亚马逊与其私人火箭公司 Blue Origin 周四签订了 120 次发射合同，计划将逾 5000 颗亚马逊下一代宽带卫星送入轨道。发射计划将始于 2029 年，首先是使用现有的 New Glenn 7×2 火箭执行 50 次发射，然后是使用尚未经过飞行测试的更强大的新火箭 ...",
-      "keywords": [
-        "blue",
-        "origin",
-        "次发射合同",
-        "new",
-        "glenn"
-      ],
-      "importance": 1.0
-    },
-    {
-      "title": "DARPA 测试轨道装配和制造",
-      "link": "https://www.solidot.org/story?sid=86070",
-      "summary": "上周末发射的 Northrop Grumman CRS-25 商业补给任务搭载了 DARPA 资助的一项化学实验，旨在验证在太空中制造材料的可行性。任务名称是 Novel Orbital and Moon Manufacturing, Materials and Mass-efficient Design，缩写 NOM4D。项目的核心目标是实现太空超大型结构的建造。所谓超大型结构指的是长度超过 100 米。要建造此类结构，要么采用折叠方式，要么进行多次发射；但两种方案都受到火箭整流罩尺寸的限制。DARPA 于 五年前启动了 NOM4D 项目，旨在为太空中的材料加工、制造和设计提供概念验证。迄今...",
-      "source": "Solidot",
-      "pub_date": "Thu, 03 Dec 2026 22:00:58 +0800",
-      "fetched_at": "2026-12-04T08:00:12.214154",
-      "categories": [
-        "space"
-      ],
-      "ai_summary": "上周末发射的 Northrop Grumman CRS-25 商业补给任务搭载了 DARPA 资助的一项化学实验，旨在验证在太空中制造材料的可行性。任务名称是 Novel Orbital and Moon Manufacturing, Materials and Mass-efficient Des...",
-      "keywords": [
-        "darpa",
-        "and",
-        "nom",
-        "测试轨道装配和制造",
-        "上周末发射的"
-      ],
-      "importance": 0
     }
   ],
-  "updated_at": "2026-12-04T08:00:24.381265"
+  "updated_at": "2026-12-04T12:00:35.356726"
 }

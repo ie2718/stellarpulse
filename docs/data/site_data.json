@@ -5,15 +5,15 @@
     "tagline": "Pulse from the stars, capturing every ripple of tech frontier.",
     "tagline_cn": "来自星辰的脉动，捕捉科技前沿每一丝波动。",
     "version": "2.0",
-    "last_update": "2026-12-05T08:00:32.207796",
-    "total_items": 11
+    "last_update": "2026-12-05T12:00:37.799755",
+    "total_items": 14
   },
   "categories": {
     "ai": {
       "name": "AI & LLM",
       "name_cn": "AI & 大模型",
       "emoji": "🤖",
-      "count": 9
+      "count": 12
     },
     "robotics": {
       "name": "Robotics",
@@ -29,13 +29,13 @@
     }
   },
   "stats": {
-    "total_items": 11,
-    "today_items": 11,
+    "total_items": 14,
+    "today_items": 14,
     "sources": {
       "量子位": 7,
-      "HackerNews": 4
+      "HackerNews": 7
     },
-    "last_update": "2026-12-05T08:00:32.207796"
+    "last_update": "2026-12-05T12:00:37.799755"
   },
   "trending": [
     {
@@ -44,7 +44,7 @@
       "summary": "让认知与“感知行动”高效协作",
       "source": "量子位",
       "pub_date": "Fri, 04 Dec 2026 01:39:44 +0000",
-      "fetched_at": "2026-12-05T08:00:19.814606",
+      "fetched_at": "2026-12-05T12:00:21.988043",
       "categories": [
         "robotics"
       ],
@@ -59,12 +59,92 @@
       "importance": 0.5
     },
     {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "link": "https://echo.ls/dots-cwc/",
+      "summary": "👍 296 | 💬 127",
+      "source": "HackerNews",
+      "pub_date": "2026-12-05T08:32:42",
+      "fetched_at": "2026-12-05T12:00:23.177074",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "👍 296 | 💬 127",
+      "keywords": [
+        "my",
+        "openai",
+        "dot",
+        "made",
+        "discovery"
+      ],
+      "importance": 0.5
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "summary": "👍 99 | 💬 36",
+      "source": "HackerNews",
+      "pub_date": "2026-12-05T09:56:13",
+      "fetched_at": "2026-12-05T12:00:23.758488",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "👍 99 | 💬 36",
+      "keywords": [
+        "openai",
+        "smooth",
+        "four",
+        "dimensional",
+        "poincar"
+      ],
+      "importance": 0.5
+    },
+    {
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "summary": "👍 94 | 💬 21",
+      "source": "HackerNews",
+      "pub_date": "2026-12-05T09:08:51",
+      "fetched_at": "2026-12-05T12:00:24.257121",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "👍 94 | 💬 21",
+      "keywords": [
+        "openai",
+        "math",
+        "papers",
+        "exotic",
+        "four"
+      ],
+      "importance": 0.5
+    },
+    {
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "summary": "👍 111 | 💬 15",
+      "source": "HackerNews",
+      "pub_date": "2026-12-05T06:01:24",
+      "fetched_at": "2026-12-05T12:00:28.224324",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "👍 111 | 💬 15",
+      "keywords": [
+        "openai",
+        "matrix",
+        "multiplication",
+        "paper",
+        "solved"
+      ],
+      "importance": 0.5
+    },
+    {
       "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
       "link": "https://www.qbitai.com/2026/12/515018.html",
       "summary": "",
       "source": "量子位",
       "pub_date": "Fri, 04 Dec 2026 06:37:47 +0000",
-      "fetched_at": "2026-12-05T08:00:19.813766",
+      "fetched_at": "2026-12-05T12:00:21.986677",
       "categories": [
         "ai"
       ],
@@ -84,7 +164,7 @@
       "summary": "全组共用一个AI同事，超丝滑！",
       "source": "量子位",
       "pub_date": "Fri, 04 Dec 2026 06:30:35 +0000",
-      "fetched_at": "2026-12-05T08:00:19.814036",
+      "fetched_at": "2026-12-05T12:00:21.987089",
       "categories": [
         "ai"
       ],
@@ -104,7 +184,7 @@
       "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
       "source": "量子位",
       "pub_date": "Fri, 04 Dec 2026 03:57:24 +0000",
-      "fetched_at": "2026-12-05T08:00:19.814453",
+      "fetched_at": "2026-12-05T12:00:21.987784",
       "categories": [
         "ai"
       ],
@@ -124,7 +204,7 @@
       "summary": "许华哲创业最新交卷",
       "source": "量子位",
       "pub_date": "Fri, 04 Dec 2026 03:23:36 +0000",
-      "fetched_at": "2026-12-05T08:00:19.814534",
+      "fetched_at": "2026-12-05T12:00:21.987920",
       "categories": [
         "robotics"
       ],
@@ -144,7 +224,7 @@
       "summary": "",
       "source": "量子位",
       "pub_date": "Thu, 03 Dec 2026 13:41:53 +0000",
-      "fetched_at": "2026-12-05T08:00:19.814616",
+      "fetched_at": "2026-12-05T12:00:21.988061",
       "categories": [
         "ai"
       ],
@@ -155,120 +235,20 @@
         "希尔伯特空间不变子空间问题告破"
       ],
       "importance": 0
-    },
-    {
-      "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
-      "link": "https://www.qbitai.com/2026/12/514845.html",
-      "summary": "奇点真的存在",
-      "source": "量子位",
-      "pub_date": "Thu, 03 Dec 2026 13:39:44 +0000",
-      "fetched_at": "2026-12-05T08:00:19.814685",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "奇点真的存在",
-      "keywords": [
-        "顶级黑客认输",
-        "ai",
-        "现在比我更聪明",
-        "梁文锋会是这个时代的英雄",
-        "奇点真的存在"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "link": "https://an.dywa.ng/ecc.html",
-      "summary": "👍 705 | 💬 504",
-      "source": "HackerNews",
-      "pub_date": "2026-12-05T00:00:11",
-      "fetched_at": "2026-12-05T08:00:20.941979",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "👍 705 | 💬 504",
-      "keywords": [
-        "did",
-        "ai",
-        "rediscover",
-        "cryptographic",
-        "attack"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "Claude still falls for old jailbreak exploits",
-      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "summary": "👍 263 | 💬 142",
-      "source": "HackerNews",
-      "pub_date": "2026-12-05T02:03:19",
-      "fetched_at": "2026-12-05T08:00:21.554375",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "👍 263 | 💬 142",
-      "keywords": [
-        "claude",
-        "still",
-        "falls",
-        "for",
-        "old"
-      ],
-      "importance": 0
-    },
-    {
-      "title": "Intellectual Debt After Generative AI",
-      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "summary": "👍 452 | 💬 332",
-      "source": "HackerNews",
-      "pub_date": "2026-12-04T15:24:44",
-      "fetched_at": "2026-12-05T08:00:26.991447",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "👍 452 | 💬 332",
-      "keywords": [
-        "intellectual",
-        "debt",
-        "after",
-        "generative",
-        "ai"
-      ],
-      "importance": 0
     }
   ],
   "latest": [
     {
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "link": "https://github.com/needlestack/lest-c64",
-      "summary": "👍 90 | 💬 31",
-      "source": "HackerNews",
-      "pub_date": "2026-12-05T03:33:25",
-      "fetched_at": "2026-12-05T08:00:27.531616",
-      "categories": [
-        "ai"
-      ],
-      "ai_summary": "👍 90 | 💬 31",
-      "keywords": [
-        "first",
-        "person",
-        "game",
-        "written",
-        "in"
-      ],
-      "importance": 0
-    },
-    {
       "title": "Intellectual Debt After Generative AI",
       "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "summary": "👍 452 | 💬 332",
+      "summary": "👍 511 | 💬 358",
       "source": "HackerNews",
       "pub_date": "2026-12-04T15:24:44",
-      "fetched_at": "2026-12-05T08:00:26.991447",
+      "fetched_at": "2026-12-05T12:00:33.024270",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 452 | 💬 332",
+      "ai_summary": "👍 511 | 💬 358",
       "keywords": [
         "intellectual",
         "debt",
@@ -281,14 +261,14 @@
     {
       "title": "Claude still falls for old jailbreak exploits",
       "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "summary": "👍 263 | 💬 142",
+      "summary": "👍 324 | 💬 186",
       "source": "HackerNews",
       "pub_date": "2026-12-05T02:03:19",
-      "fetched_at": "2026-12-05T08:00:21.554375",
+      "fetched_at": "2026-12-05T12:00:29.658549",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 263 | 💬 142",
+      "ai_summary": "👍 324 | 💬 186",
       "keywords": [
         "claude",
         "still",
@@ -299,16 +279,36 @@
       "importance": 0
     },
     {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "link": "https://an.dywa.ng/ecc.html",
-      "summary": "👍 705 | 💬 504",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "summary": "👍 111 | 💬 15",
       "source": "HackerNews",
-      "pub_date": "2026-12-05T00:00:11",
-      "fetched_at": "2026-12-05T08:00:20.941979",
+      "pub_date": "2026-12-05T06:01:24",
+      "fetched_at": "2026-12-05T12:00:28.224324",
       "categories": [
         "ai"
       ],
-      "ai_summary": "👍 705 | 💬 504",
+      "ai_summary": "👍 111 | 💬 15",
+      "keywords": [
+        "openai",
+        "matrix",
+        "multiplication",
+        "paper",
+        "solved"
+      ],
+      "importance": 0.5
+    },
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "link": "https://an.dywa.ng/ecc.html",
+      "summary": "👍 807 | 💬 573",
+      "source": "HackerNews",
+      "pub_date": "2026-12-05T00:00:11",
+      "fetched_at": "2026-12-05T12:00:25.968530",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "👍 807 | 💬 573",
       "keywords": [
         "did",
         "ai",
@@ -319,12 +319,72 @@
       "importance": 0
     },
     {
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "summary": "👍 94 | 💬 21",
+      "source": "HackerNews",
+      "pub_date": "2026-12-05T09:08:51",
+      "fetched_at": "2026-12-05T12:00:24.257121",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "👍 94 | 💬 21",
+      "keywords": [
+        "openai",
+        "math",
+        "papers",
+        "exotic",
+        "four"
+      ],
+      "importance": 0.5
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "summary": "👍 99 | 💬 36",
+      "source": "HackerNews",
+      "pub_date": "2026-12-05T09:56:13",
+      "fetched_at": "2026-12-05T12:00:23.758488",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "👍 99 | 💬 36",
+      "keywords": [
+        "openai",
+        "smooth",
+        "four",
+        "dimensional",
+        "poincar"
+      ],
+      "importance": 0.5
+    },
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "link": "https://echo.ls/dots-cwc/",
+      "summary": "👍 296 | 💬 127",
+      "source": "HackerNews",
+      "pub_date": "2026-12-05T08:32:42",
+      "fetched_at": "2026-12-05T12:00:23.177074",
+      "categories": [
+        "ai"
+      ],
+      "ai_summary": "👍 296 | 💬 127",
+      "keywords": [
+        "my",
+        "openai",
+        "dot",
+        "made",
+        "discovery"
+      ],
+      "importance": 0.5
+    },
+    {
       "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
       "link": "https://www.qbitai.com/2026/12/514845.html",
       "summary": "奇点真的存在",
       "source": "量子位",
       "pub_date": "Thu, 03 Dec 2026 13:39:44 +0000",
-      "fetched_at": "2026-12-05T08:00:19.814685",
+      "fetched_at": "2026-12-05T12:00:21.988172",
       "categories": [
         "ai"
       ],
@@ -344,7 +404,7 @@
       "summary": "",
       "source": "量子位",
       "pub_date": "Thu, 03 Dec 2026 13:41:53 +0000",
-      "fetched_at": "2026-12-05T08:00:19.814616",
+      "fetched_at": "2026-12-05T12:00:21.988061",
       "categories": [
         "ai"
       ],
@@ -362,7 +422,7 @@
       "summary": "让认知与“感知行动”高效协作",
       "source": "量子位",
       "pub_date": "Fri, 04 Dec 2026 01:39:44 +0000",
-      "fetched_at": "2026-12-05T08:00:19.814606",
+      "fetched_at": "2026-12-05T12:00:21.988043",
       "categories": [
         "robotics"
       ],
@@ -382,7 +442,7 @@
       "summary": "许华哲创业最新交卷",
       "source": "量子位",
       "pub_date": "Fri, 04 Dec 2026 03:23:36 +0000",
-      "fetched_at": "2026-12-05T08:00:19.814534",
+      "fetched_at": "2026-12-05T12:00:21.987920",
       "categories": [
         "robotics"
       ],
@@ -402,7 +462,7 @@
       "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
       "source": "量子位",
       "pub_date": "Fri, 04 Dec 2026 03:57:24 +0000",
-      "fetched_at": "2026-12-05T08:00:19.814453",
+      "fetched_at": "2026-12-05T12:00:21.987784",
       "categories": [
         "ai"
       ],
@@ -422,7 +482,7 @@
       "summary": "全组共用一个AI同事，超丝滑！",
       "source": "量子位",
       "pub_date": "Fri, 04 Dec 2026 06:30:35 +0000",
-      "fetched_at": "2026-12-05T08:00:19.814036",
+      "fetched_at": "2026-12-05T12:00:21.987089",
       "categories": [
         "ai"
       ],
@@ -442,7 +502,7 @@
       "summary": "",
       "source": "量子位",
       "pub_date": "Fri, 04 Dec 2026 06:37:47 +0000",
-      "fetched_at": "2026-12-05T08:00:19.813766",
+      "fetched_at": "2026-12-05T12:00:21.986677",
       "categories": [
         "ai"
       ],
@@ -457,5 +517,5 @@
       "importance": 0
     }
   ],
-  "updated_at": "2026-12-05T08:00:32.207796"
+  "updated_at": "2026-12-05T12:00:37.799755"
 }
